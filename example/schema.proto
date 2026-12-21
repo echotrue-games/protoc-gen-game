@@ -1,0 +1,5623 @@
+syntax = "proto3";
+
+option go_package = "mew/game/proto/cfg";
+
+package cfg;
+
+
+message AccountlevelData {
+     int32 id = 1 ;
+     int32 level = 2 ;
+     int64 exp = 3 ;
+     LISTR prize = 4 ;
+     LISTI unlockfunction = 5 ;
+}
+message ActivitydescriptionData {
+     int32 id = 1 ;
+     int32 eventgroup = 2 ;
+     string event = 3 ;
+     int32 weight = 4 ;
+     int32 reward = 5 ;
+     LISTI args = 6 ;
+     string description = 7 ;
+     string icon = 8 ;
+}
+message ActivityitemData {
+     int32 id = 1 ;
+     LISTR itemid = 2 ;
+     string itemname = 3 ;
+     int32 num = 4 ;
+     int32 weight = 5 ;
+}
+message ActivitylibaoData {
+     string id = 1 ;
+     int32 buycondtype = 2 ;
+     int32 buycond = 3 ;
+     bool ispay = 4 ;
+     string proid = 5 ;
+     LISTR diamprice = 6 ;
+     int32 price = 7 ;
+     string name = 8 ;
+     LISTR prize = 9 ;
+}
+message ActivitylotteryData {
+     int32 id = 1 ;
+     string name = 2 ;
+     LISTR num = 3 ;
+     int32 weight = 4 ;
+     int32 drawlimit = 5 ;
+     bool isgrandprize = 6 ;
+}
+message ActivitymapData {
+     int32 id = 1 ;
+     int32 eventid = 2 ;
+}
+message ActivityshopData {
+     int32 id = 1 ;
+     int32 idgroup = 2 ;
+     int32 sort = 3 ;
+     string name = 4 ;
+     string desc = 5 ;
+     LISTR num = 6 ;
+     int32 weight = 7 ;
+     LISTR price = 8 ;
+}
+message ActivityzixuanData {
+     int32 id = 1 ;
+     LISTR zixuanprize = 2 ;
+     bool notice = 3 ;
+     bool ismoren = 4 ;
+}
+message AddArgs {
+     string Atype = 1 ;
+     int32 Arg = 2 ;
+     int32 Val = 3 ;
+}
+message AddattrData {
+     int32 masterid = 1 ;
+     string masterquality = 2 ;
+     int32 quality = 3 ;
+     int32 wt = 4 ;
+     map<string, int64> minattr = 5 ;
+     map<string, int64> maxattr = 6 ;
+}
+message AppearconfigData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     int32 subtype = 3 ;
+     int32 heroid = 4 ;
+     int32 order = 5 ;
+     string name = 6 ;
+     string picture = 7 ;
+     int32 attrobj = 8 ;
+     LISTA attr = 9 ;
+     string index = 10 ;
+     int32 time = 11 ;
+     int32 isdefault = 12 ;
+     int32 activation = 13 ;
+     int32 activationitem = 14 ;
+}
+message ArtifactarousalData {
+     int32 id = 1 ;
+     int32 artifactid = 2 ;
+     string name = 3 ;
+     int32 grade = 4 ;
+     int32 needstar = 5 ;
+     int32 awakelevel = 6 ;
+     int32 skill = 7 ;
+     LISTR awakedeplete = 8 ;
+     int32 nextawake = 9 ;
+     map<string, int64> attribute = 10 ;
+}
+message ArtifactarousalskillData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string text = 3 ;
+     int32 awakelevel = 4 ;
+     map<string, int64> attribute = 5 ;
+     string icon = 6 ;
+}
+message ArtifactbasicData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string pic = 3 ;
+     string icon = 4 ;
+     int32 model = 5 ;
+     int32 piece = 6 ;
+     LISTR synthesis = 7 ;
+     int32 grade = 8 ;
+     int32 initialstar = 9 ;
+     int32 initiallevel = 10 ;
+     int32 wears = 11 ;
+     int32 position1 = 12 ;
+     int32 position2 = 13 ;
+     int32 position3 = 14 ;
+     int32 position4 = 15 ;
+     int32 skill = 16 ;
+     int32 arousalskill = 17 ;
+     map<string, int64> attribute = 18 ;
+}
+message ArtifactcomponentData {
+     int32 id = 1 ;
+     int32 positionid = 2 ;
+     string cpname = 3 ;
+     int32 grade = 4 ;
+     int32 type = 5 ;
+     int32 stars = 6 ;
+     int32 deplete = 7 ;
+     int32 nextid = 8 ;
+     string nowattribute = 9 ;
+     int64 nowvalue = 10 ;
+     string nextattribute = 11 ;
+     int64 nextvalue = 12 ;
+}
+message ArtifactillustratedData {
+     int32 id = 1 ;
+     int32 artifactid = 2 ;
+     string name = 3 ;
+     int32 grade = 4 ;
+     map<string, int64> attribute = 5 ;
+}
+message ArtifactshopData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     int32 artifactid = 3 ;
+     string name = 4 ;
+     int32 num = 5 ;
+     int32 grade = 6 ;
+     LISTR consumption = 7 ;
+     LISTR decompose = 8 ;
+}
+message ArtifactstarsData {
+     int32 id = 1 ;
+     int32 artifactid = 2 ;
+     string name = 3 ;
+     int32 grade = 4 ;
+     int32 star = 5 ;
+     LISTL talent = 6 ;
+     int32 skilllevel = 7 ;
+     int32 skill = 8 ;
+     LISTR deplete = 9 ;
+     int32 nextstar = 10 ;
+     int32 wears = 11 ;
+     map<string, int64> attribute = 12 ;
+}
+message ArtifacttalentData {
+     int32 id = 1 ;
+     string text = 2 ;
+     int32 skill = 3 ;
+     int32 bonus = 4 ;
+     LISTA attribute = 5 ;
+}
+message ArtifactupgradeData {
+     int32 id = 1 ;
+     int32 level = 2 ;
+     int32 grade = 3 ;
+     LISTR deplete = 4 ;
+     int32 nextlevel = 5 ;
+     map<string, int64> attribute = 6 ;
+}
+message AsyncbtnData {
+     string key = 1 ;
+     string name = 2 ;
+     string icon = 3 ;
+     string uiname = 4 ;
+     bool isshousuo = 5 ;
+     bool isactivity = 6 ;
+     int32 column = 7 ;
+     map<string, int32> cond = 8 ;
+     string spine = 9 ;
+    repeated string ver = 10 [packed = false];
+     int32 page = 11 ;
+}
+message ATTR {
+     string Key = 1 ;
+     int64 Val = 2 ;
+}
+message BarrierbuffData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string name = 3 ;
+     int32 buffqua = 4 ;
+     int32 range = 5 ;
+     int32 pic = 6 ;
+     int32 buffid = 7 ;
+     int32 revive = 8 ;
+     int32 heal = 9 ;
+     string desc = 10 ;
+}
+message BattlefailData {
+     int32 id = 1 ;
+     string showlogo = 2 ;
+     string showtext = 3 ;
+     int32 jumpid = 4 ;
+}
+message BattlepassargsData {
+     int32 trigger = 1 ;
+    repeated int32 args = 2 [packed = true];
+}
+message BattlepasscomData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 btype = 3 ;
+     int32 trigger = 4 ;
+     int32 reftype = 5 ;
+     int64 reftime = 6 ;
+     string proid = 7 ;
+     int32 price = 8 ;
+     int32 prizegroup = 9 ;
+     int32 gid = 10 ;
+     LISTR onceprizep = 11 ;
+     LISTR totalvalue = 12 ;
+}
+message BattlepassData {
+     int32 id = 1 ;
+     int32 prizegroup = 2 ;
+     int32 nval = 3 ;
+     LISTR prizef = 4 ;
+     LISTR prizep = 5 ;
+}
+message BeautyactionData {
+     int32 id = 1 ;
+     int32 skillall = 2 ;
+    repeated int32 skillhit = 3 [packed = true];
+     string skilleffect = 4 ;
+}
+message BeautycomData {
+     string id = 1 ;
+     LISTA attr = 2 ;
+     int32 itemid = 3 ;
+     int32 pool = 4 ;
+}
+message BeautyData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 num = 3 ;
+     int32 itemid = 4 ;
+     int32 quality = 5 ;
+     int32 skilldrop = 6 ;
+     int32 modelid = 7 ;
+     string portrait = 8 ;
+     string banner = 9 ;
+     int32 atktype = 10 ;
+     int32 attrProportion = 11 ;
+     int32 soundid1 = 12 ;
+     int32 soundid2 = 13 ;
+     int32 skillsoundid = 14 ;
+    repeated int32 isreject = 15 [packed = true];
+}
+message BeautygiftData {
+     string id = 1 ;
+     int32 buycondtype = 2 ;
+     int32 buycond = 3 ;
+     bool ispay = 4 ;
+     string proid = 5 ;
+     LISTR diamprice = 6 ;
+     int32 price = 7 ;
+     string name = 8 ;
+     LISTR prize = 9 ;
+}
+message BeautyguideData {
+     int32 guideid = 1 ;
+     int32 beautyid = 2 ;
+     int32 star = 3 ;
+     map<string, int64> pbattr = 4 ;
+}
+message BeautylvData {
+     int32 id = 1 ;
+     int32 beautyid = 2 ;
+     int32 lv = 3 ;
+     int32 itemneed = 4 ;
+     int32 lvexp = 5 ;
+     map<string, int64> intiattr = 6 ;
+}
+message BeautyposData {
+     string pos = 1 ;
+     LISTK condv = 2 ;
+     string trigger = 3 ;
+     int32 targs = 4 ;
+    repeated SKRC runcond = 5 [packed = false];
+     string desc = 6 ;
+}
+message BeautyskillData {
+     int32 id = 1 ;
+     int32 beautyid = 2 ;
+     int32 star = 3 ;
+     int32 skilllevel = 4 ;
+     int32 skillid = 5 ;
+}
+message BeautystarData {
+     int32 id = 1 ;
+     int32 beautyid = 2 ;
+     int32 star = 3 ;
+    repeated ATTR starstagemap = 4 [packed = false];
+     int32 starneed = 5 ;
+     LISTA specilprop = 6 ;
+}
+message BFEFF {
+     int32 BuffID = 1 ;
+     int32 Round = 2 ;
+     int32 MaxLay = 3 ;
+     int32 Lay = 4 ;
+     int32 Pro = 5 ;
+    repeated ATTR Attr = 6 [packed = false];
+    repeated ATTR DynAttr = 7 [packed = false];
+     string Cleartime = 8 ;
+    repeated int32 Clearargs = 9 [packed = true];
+     int32 PetBuff = 10 ;
+     int32 Target = 11 ;
+}
+message BianguantuxijiangliData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 wave = 3 ;
+     int32 num = 4 ;
+     int32 alevel = 5 ;
+     int32 nextlevel = 6 ;
+     int32 range = 7 ;
+     int32 buffid = 8 ;
+     int32 picture = 9 ;
+     LISTR dayprizes = 10 ;
+     string icon = 11 ;
+     string desc = 12 ;
+}
+message BlackwordsData {
+     string word = 1 ;
+}
+message BooksconsumesData {
+     int32 quality = 1 ;
+     int32 num = 2 ;
+     map<string, int64> attribute = 3 ;
+}
+message BooksgradeData {
+     int32 lv = 1 ;
+     int32 order = 2 ;
+     map<int32, int32> need = 3 ;
+     map<string, int64> attribute = 4 ;
+     int32 nextlv = 5 ;
+     int32 stage = 6 ;
+}
+message BooksgradelevelData {
+     int32 id = 1 ;
+     int32 stage = 2 ;
+     int32 nextstage = 3 ;
+     int32 minlevel = 4 ;
+     int32 maxlevel = 5 ;
+     LISTR cost = 6 ;
+     map<string, int64> attribute = 7 ;
+}
+message BottomData {
+     int32 quality = 1 ;
+     string box = 2 ;
+}
+message BountyrewardData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     LISTR reward = 3 ;
+}
+message BuffeffData {
+     int32 id = 1 ;
+     BFEFF bargs = 2 ;
+     int32 extarg = 3 ;
+    repeated AddArgs speicelextarg = 4 [packed = false];
+     int32 turnlimit = 5 ;
+     int32 clearaddbuff = 6 ;
+     int32 linkbuff = 7 ;
+     string sdkey = 8 ;
+     int32 herolimit = 9 ;
+     bool isdispel = 10 ;
+}
+message BulletData {
+     int32 id = 1 ;
+     int32 ntype = 2 ;
+     string bulleteffect = 3 ;
+     int32 flytime = 4 ;
+     int32 offx = 5 ;
+     int32 offy = 6 ;
+     int32 hit = 7 ;
+    repeated int32 randomy = 8 [packed = true];
+     int32 flipx = 9 ;
+}
+message BurningchibiData {
+     int32 id = 1 ;
+     int32 idgroup = 2 ;
+     int32 hurdlesType = 3 ;
+     LISTL lasthurdles = 4 ;
+     LISTL nexthurdles = 5 ;
+     int32 levellayers = 6 ;
+     int32 monsterlineup = 7 ;
+     LISTR reward = 8 ;
+     int32 buffgroup = 9 ;
+     int32 coefficientmin = 10 ;
+     int32 coefficientmax = 11 ;
+}
+message CardcompositeData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 cardcomposite = 3 ;
+     int32 cardnum = 4 ;
+}
+message CbsuppressData {
+     int32 id = 1 ;
+     int32 cbmax = 2 ;
+     int32 cbmin = 3 ;
+     int32 skillid = 4 ;
+}
+message ChapterchestsData {
+     int32 id = 1 ;
+     int32 chapterId = 2 ;
+     int32 sort = 3 ;
+     string name = 4 ;
+     int32 unlockId = 5 ;
+     int32 mainline = 6 ;
+     int32 starneed = 7 ;
+     LISTR reward = 8 ;
+}
+message ChapterData {
+     int32 id = 1 ;
+     string chaptername = 2 ;
+     string chaptershow = 3 ;
+     int32 needlevel = 4 ;
+     string description = 5 ;
+}
+message ChaptersData {
+     int32 id = 1 ;
+     int32 chapter = 2 ;
+     string name = 3 ;
+     int32 npcgroupid = 4 ;
+     int32 unlocksage = 5 ;
+     int32 starchallenge = 6 ;
+     LISTR reward = 7 ;
+}
+message ChatcomData {
+     string key = 1 ;
+    repeated int32 ints = 2 [packed = true];
+    repeated string strs = 3 [packed = false];
+    repeated RC atn = 4 [packed = false];
+}
+message ChibibuffData {
+     int32 id = 1 ;
+     int32 frame = 2 ;
+     int32 groupid = 3 ;
+     string buffname = 4 ;
+     int32 type = 5 ;
+     int32 typevalue = 6 ;
+     int32 buffid = 7 ;
+     map<string, int64> intiattr = 8 ;
+     int32 uptype = 9 ;
+     int64 upvaluelimit = 10 ;
+     int32 groupweight = 11 ;
+     string desc = 12 ;
+     int32 bufficon = 13 ;
+     int32 bufflimit = 14 ;
+}
+message ChibibuffdrawData {
+     int32 id = 1 ;
+     int32 buffid = 2 ;
+     int32 groupid = 3 ;
+     int32 groupweight = 4 ;
+}
+message ChibicomData {
+     string key = 1 ;
+    repeated int32 ints = 2 [packed = true];
+     LISTR prizes = 3 ;
+}
+message ChibinpcData {
+     int32 id = 1 ;
+    repeated MG ginfo = 2 [packed = false];
+}
+message ChibisaodangData {
+     int32 idgroup = 1 ;
+     int32 levellayers = 2 ;
+     LISTR reward = 3 ;
+}
+message ChibishopData {
+     int32 id = 1 ;
+     int32 idgroup = 2 ;
+     int32 sort = 3 ;
+     string name = 4 ;
+     string desc = 5 ;
+     LISTR num = 6 ;
+     int32 weight = 7 ;
+     LISTR price = 8 ;
+}
+message CjtaskData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     int32 tasktrigger = 3 ;
+     int32 mainjudgment = 4 ;
+     int32 syjudgment = 5 ;
+     LISTR reward = 6 ;
+}
+message CommonData {
+     string id = 1 ;
+     int32 val = 2 ;
+    repeated int32 vals = 3 [packed = true];
+     LISTR prizes = 4 ;
+     LISTA attr = 5 ;
+}
+message CopyData {
+     int32 id = 1 ;
+     int32 copytype = 2 ;
+     string desc = 3 ;
+     int32 sort = 4 ;
+     LISTR prizesshow = 5 ;
+}
+message CpprizeData {
+     int32 id = 1 ;
+     int32 hero = 2 ;
+     LISTR item = 3 ;
+}
+message CrossarenacomData {
+     int32 id = 1 ;
+     int32 val = 2 ;
+    repeated int32 vals = 3 [packed = true];
+    repeated RC prizes = 4 [packed = false];
+}
+message CrossarenanpcData {
+     int32 rank = 1 ;
+     int32 robot = 2 ;
+     int32 duanwei = 3 ;
+     string name = 4 ;
+}
+message CrossarenarankstageData {
+     int32 rankstage = 1 ;
+     int32 limitbattle = 2 ;
+     int32 limitstar = 3 ;
+     string rankname = 4 ;
+     LISTR reward = 5 ;
+}
+message CrossgcommData {
+     int32 key = 1 ;
+     int32 v = 2 ;
+}
+message CrossgroupData {
+     int32 ctype = 1 ;
+     int32 secinte = 2 ;
+     int32 minactnum = 3 ;
+     int32 crossdataemit = 4 ;
+     int32 comptype = 5 ;
+     int32 refreshtype = 6 ;
+}
+message CumulativecomData {
+     string id = 1 ;
+     int32 mailid = 2 ;
+     string explain = 3 ;
+}
+message DailysweepingData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     LISTR reward = 3 ;
+}
+message DaycumulativeitemData {
+     string id = 1 ;
+    repeated string ver = 2 [packed = false];
+     int64 cumulative = 3 ;
+     LISTR prize = 4 ;
+}
+message DaymailData {
+     string id = 1 ;
+    repeated string ver = 2 [packed = false];
+     int32 openday = 3 ;
+     int32 recnum = 4 ;
+     LISTR prize = 5 ;
+}
+message DaytaskData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     int32 tasktrigger = 3 ;
+     int32 mainjudgment = 4 ;
+     int32 syjudgment = 5 ;
+     LISTR reward = 6 ;
+}
+message DecisiveroundData {
+     int32 id = 1 ;
+     int32 round = 2 ;
+     map<string, int64> intiattr = 3 ;
+     string desc = 4 ;
+}
+message Drawbt {
+     int32 tv = 1 ;
+     int32 pool = 2 ;
+}
+message DrawData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 type = 3 ;
+     int32 pool = 4 ;
+     int32 floorspool = 5 ;
+     int32 floorsnum = 6 ;
+     int32 guidepool = 7 ;
+     int32 pricemax = 8 ;
+     LISTR prizes = 9 ;
+     int32 dayfree = 10 ;
+     LISTR price2 = 11 ;
+     LISTR price = 12 ;
+     int32 dop = 13 ;
+     int32 exchangemax = 14 ;
+}
+message DressupallData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string dtype = 3 ;
+     int32 modeltype = 4 ;
+     int32 condtype = 5 ;
+     int32 cond = 6 ;
+     map<string, int64> attribute1 = 7 ;
+     string itemicon = 8 ;
+     string effct = 9 ;
+     string des = 10 ;
+     int32 show = 11 ;
+     int64 time = 12 ;
+     int32 tiaozhuan = 13 ;
+     int32 color = 14 ;
+     int32 order = 15 ;
+     string modelid = 16 ;
+}
+message DropData {
+     int32 id = 1 ;
+     string desc = 2 ;
+     int32 gtype = 3 ;
+     int32 droptype = 4 ;
+     int32 gid = 5 ;
+     int32 weight = 6 ;
+     bool drand = 7 ;
+     LISTR reward = 8 ;
+}
+message DuihuanmaData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 num = 3 ;
+     LISTR prize = 4 ;
+}
+message ExchangeData {
+     int32 id = 1 ;
+     int32 key = 2 ;
+     LISTR cost = 3 ;
+     LISTR prize = 4 ;
+}
+message ExplicitData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string name = 3 ;
+     int32 itemid = 4 ;
+     LISTA attr = 5 ;
+     int32 num = 6 ;
+     int32 modelid = 7 ;
+}
+message FactionwinsrewardData {
+     int32 id = 1 ;
+     string rank = 2 ;
+     LISTR reward = 3 ;
+}
+message FactionwinsvalueData {
+     int32 id = 1 ;
+     int32 value1 = 2 ;
+     int32 value2 = 3 ;
+     int32 value3 = 4 ;
+     int32 value4 = 5 ;
+     int32 value5 = 6 ;
+     int32 value6 = 7 ;
+     int32 value7 = 8 ;
+     LISTR value8 = 9 ;
+     int32 value9 = 10 ;
+}
+message FateconfigData {
+     int32 fatenum = 1 ;
+     int32 gid = 2 ;
+     string fatename = 3 ;
+     string txt = 4 ;
+     LISTI heroid = 5 ;
+     LISTI herostar = 6 ;
+     map<string, int64> attributegroup = 7 ;
+}
+message FunctioninfoData {
+     int32 id = 1 ;
+     string funcname = 2 ;
+     string funckey = 3 ;
+     int32 off = 4 ;
+}
+message GdzzbossData {
+     string id = 1 ;
+     string name = 2 ;
+     string pic = 3 ;
+     int32 groupid = 4 ;
+     int32 bufftype = 5 ;
+     int32 buffcondition = 6 ;
+     int32 guildtrialbuff = 7 ;
+     string buffdesc = 8 ;
+}
+message GdzzcomData {
+     int32 id = 1 ;
+     string key = 2 ;
+    repeated int32 ints = 3 [packed = true];
+     LISTR prizes = 4 ;
+}
+message GdzzjifenData {
+     string id = 1 ;
+     int64 min = 2 ;
+     int64 max = 3 ;
+     int32 baodi = 4 ;
+     int32 zhuanhua = 5 ;
+}
+message GdzzlibaoData {
+     string id = 1 ;
+     int32 buycondtype = 2 ;
+     int32 buycond = 3 ;
+     bool ispay = 4 ;
+     string proid = 5 ;
+     LISTR diamprice = 6 ;
+     int32 price = 7 ;
+     string name = 8 ;
+     LISTR prize = 9 ;
+}
+message GdzzrankData {
+     int32 id = 1 ;
+    repeated int32 rank = 2 [packed = true];
+     LISTR prizes = 3 ;
+     int32 type = 4 ;
+     int32 conversion = 5 ;
+}
+message GeneralqualityData {
+     int32 quality = 1 ;
+     int32 baseStar = 2 ;
+     int32 maxstar = 3 ;
+     bool akeystarup = 4 ;
+     bool akeystarup2 = 5 ;
+     int32 starup2max = 6 ;
+}
+message GetgoldData {
+     int32 id = 1 ;
+     int32 level = 2 ;
+     int32 type = 3 ;
+     LISTR reward = 4 ;
+}
+message GodroadData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 openid = 3 ;
+     LISTR prize = 4 ;
+     string explain = 5 ;
+}
+message GuidebattleData {
+     int32 htid = 1 ;
+     int32 npcgroupid = 2 ;
+     int32 levelid = 3 ;
+     LISTI starttalk = 4 ;
+     LISTI endtalk = 5 ;
+     int32 trigger = 6 ;
+}
+message GuideData {
+     string htid = 1 ;
+     int32 gid = 2 ;
+     int32 id = 3 ;
+     string afterguide = 4 ;
+     int32 type = 5 ;
+     string uiname = 6 ;
+     string btnname = 7 ;
+    repeated KV emitCond = 8 [packed = false];
+     string name = 9 ;
+     string substance = 10 ;
+     string model = 11 ;
+     int32 isskip = 12 ;
+     int32 iszhezhao = 13 ;
+     int32 dir = 14 ;
+     int32 islock = 15 ;
+     int32 xpos = 16 ;
+     int32 ypos = 17 ;
+     int32 stop = 18 ;
+     int32 bgx = 19 ;
+     int32 bgy = 20 ;
+}
+message GuidedrawData {
+     int32 id = 1 ;
+     int32 statcid = 2 ;
+}
+message GuidetalkData {
+     int32 htid = 1 ;
+     string name = 2 ;
+     string model = 3 ;
+     int32 iszhezhao = 4 ;
+     int32 dir = 5 ;
+     string talk = 6 ;
+}
+message GuildboxData {
+     int32 id = 1 ;
+     int32 sacrificeneednum = 2 ;
+     LISTR prizes = 3 ;
+}
+message GuildcommonData {
+     string guildid = 1 ;
+     int32 val = 2 ;
+    repeated RC vals = 3 [packed = false];
+     LISTK opt = 4 ;
+}
+message GuildData {
+     int32 halllevel = 1 ;
+     int32 membernum = 2 ;
+     int32 exp = 3 ;
+     LISTR prizes = 4 ;
+}
+message GuildflagData {
+     int32 id = 1 ;
+     string flag = 2 ;
+     string badge = 3 ;
+}
+message GuildjourData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string desc = 3 ;
+}
+message GuildmaanagementData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 maxpeople = 3 ;
+     bool permission1 = 4 ;
+     bool permission2 = 5 ;
+     bool permission3 = 6 ;
+     bool permission4 = 7 ;
+     bool permission5 = 8 ;
+     bool permission6 = 9 ;
+     bool permission7 = 10 ;
+     bool permission8 = 11 ;
+     bool permission9 = 12 ;
+     bool permission10 = 13 ;
+     bool permission11 = 14 ;
+     bool permission12 = 15 ;
+     bool permission13 = 16 ;
+     bool permission14 = 17 ;
+}
+message GuildsacrificeData {
+     int32 sacrificenum = 1 ;
+     LISTR cost = 2 ;
+     int32 exp = 3 ;
+     LISTR prizes = 4 ;
+}
+message GuildtipsData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string key = 3 ;
+    repeated int32 sendcond = 4 [packed = true];
+    repeated int32 sendcondext = 5 [packed = true];
+    repeated KV cond = 6 [packed = false];
+     string content = 7 ;
+}
+message GuildtreasureData {
+     int32 id = 1 ;
+     int32 position = 2 ;
+     string name = 3 ;
+     string icon = 4 ;
+     string pic = 5 ;
+     string model = 6 ;
+     int32 star = 7 ;
+     int32 condition = 8 ;
+     int32 hole = 9 ;
+     LISTR cost = 10 ;
+     int32 drop = 11 ;
+     int32 minimumguarantee = 12 ;
+     int32 minimumguaranteedrop = 13 ;
+}
+message GuildtreasurelevelData {
+     int32 id = 1 ;
+     int32 position = 2 ;
+     int32 star = 3 ;
+     LISTR levelupcost = 4 ;
+     int32 neednum = 5 ;
+     int32 exp = 6 ;
+     LISTR rankcost = 7 ;
+     map<string, int64> intiattr = 8 ;
+     map<string, int64> intiattrrank = 9 ;
+     LISTR specialattr = 10 ;
+}
+message GuildtreasurepropData {
+     int32 id = 1 ;
+     int32 runeid = 2 ;
+     int32 position = 3 ;
+     int32 level = 4 ;
+     int32 star = 5 ;
+     int32 quality = 6 ;
+     map<string, int64> intiattr = 7 ;
+     LISTR prizes = 8 ;
+     map<string, int64> intiattraddminall = 9 ;
+     map<string, int64> intiattraddmaxall = 10 ;
+     map<string, int64> intiattraddminposition = 11 ;
+     map<string, int64> intiattraddmaxposition = 12 ;
+}
+message GuildtrialData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string pic = 3 ;
+     int32 nextlevel = 4 ;
+     int32 alevel = 5 ;
+     int32 day = 6 ;
+     int32 groupid = 7 ;
+     int32 bufftype = 8 ;
+     int32 buffcondition = 9 ;
+     int32 guildtrialbuff = 10 ;
+     string buffdesc = 11 ;
+     LISTR exprizes = 12 ;
+     LISTR prizes = 13 ;
+}
+message GuiltaskData {
+     int32 id = 1 ;
+     string gid = 2 ;
+     int32 order = 3 ;
+     int32 trigger = 4 ;
+     int32 neednum = 5 ;
+    repeated int32 cond = 6 [packed = true];
+     int32 value = 7 ;
+     string name = 8 ;
+     string desc = 9 ;
+     LISTR reword = 10 ;
+     bool stat = 11 ;
+     int32 jump = 12 ;
+}
+message GwrankrewardData {
+     int32 id = 1 ;
+     string rankname = 2 ;
+     string rankicon = 3 ;
+     int32 rankstar = 4 ;
+     LISTR failurereward = 5 ;
+     LISTR seasonreward = 6 ;
+}
+message GwrcomData {
+     string key = 1 ;
+    repeated int32 ints = 2 [packed = true];
+     LISTR prizes = 3 ;
+}
+message GwrobotData {
+     int32 id = 1 ;
+     int64 showfight = 2 ;
+     int32 npcgroup = 3 ;
+}
+message GwstarData {
+     int32 id = 1 ;
+     int32 star = 2 ;
+     int32 integral = 3 ;
+}
+message HangupcommonData {
+     string id = 1 ;
+     int32 val = 2 ;
+}
+message HangupData {
+     int32 id = 1 ;
+     int32 nubid = 2 ;
+     map<int32, int32> output = 3 ;
+     map<string, LI> expput = 4 ;
+     LISTR show = 5 ;
+}
+message Hd1001zkdjData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     int32 freshtype = 6 ;
+     int32 buynum = 7 ;
+     string Unlock = 8 ;
+     LISTR prize = 9 ;
+}
+message Hd11prizeData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     LISTR prize = 3 ;
+     string desc = 4 ;
+     string slogan = 5 ;
+     string bg = 6 ;
+}
+message Hd11taskData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 taskid = 3 ;
+     LISTR prize = 4 ;
+     string desc = 5 ;
+}
+message Hd12choujiangData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     LISTR need = 3 ;
+     int32 floorsnum = 4 ;
+     int32 Unmatchednum = 5 ;
+     int32 pricemax = 6 ;
+     LISTR prizes = 7 ;
+     int32 pool = 8 ;
+     int32 floorspool = 9 ;
+}
+message Hd12comData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+     LISTR vals = 5 ;
+     string valse = 6 ;
+}
+message Hd12libaoData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     LISTR diamprice = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     int32 discount = 10 ;
+}
+message Hd12upzhanhunData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 pooltype = 3 ;
+     LISTR zixuanprize = 4 ;
+     bool notice = 5 ;
+     bool ismoren = 6 ;
+}
+message Hd12zixuankachiData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     LISTR zixuanprize = 3 ;
+     int32 wt = 4 ;
+}
+message Hd13choujiangData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     LISTR need = 3 ;
+     int32 floorsnum = 4 ;
+     int32 pricemax = 5 ;
+     int32 pool = 6 ;
+}
+message Hd13comData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+     LISTR prize = 5 ;
+     string valse = 6 ;
+}
+message Hd13libaoData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     LISTR diamprice = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     int32 discount = 10 ;
+}
+message Hd13signData {
+     int32 id = 1 ;
+     int32 loginday = 2 ;
+     string gname = 3 ;
+     int32 gid = 4 ;
+     LISTR showprize = 5 ;
+     LISTR prize = 6 ;
+}
+message Hd13zhanlinData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 nval = 3 ;
+     LISTR prizef = 4 ;
+     LISTR prizep = 5 ;
+}
+message Hd14rankData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+    repeated int32 rank = 3 [packed = true];
+     int32 payaccumulative = 4 ;
+     LISTR prizes = 5 ;
+}
+message Hd15choujiangData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     LISTR need = 3 ;
+     int32 floorsnum = 4 ;
+     int32 pricemax = 5 ;
+     int32 pool = 6 ;
+}
+message Hd15comData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 intval = 4 ;
+     LISTR prize = 5 ;
+     string strval = 6 ;
+}
+message Hd15libaoData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string lbtype = 4 ;
+     LISTR diamprice = 5 ;
+     string proid = 6 ;
+     int32 rmbprice = 7 ;
+     int32 buynum = 8 ;
+     int32 freshtype = 9 ;
+     LISTR prize = 10 ;
+     int32 discount = 11 ;
+}
+message Hd15zhanlinData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 nval = 3 ;
+     LISTR prizef = 4 ;
+     LISTR prizep = 5 ;
+}
+message Hd16comData {
+     string id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+    repeated int32 vals = 5 [packed = true];
+}
+message Hd16randData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     LISTR reword = 3 ;
+     int32 num = 4 ;
+     int32 power = 5 ;
+     int32 getlimit = 6 ;
+}
+message Hd16targetData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 target = 3 ;
+     LISTR reword = 4 ;
+}
+message Hd17signData {
+     int32 id = 1 ;
+     int32 loginday = 2 ;
+     string gname = 3 ;
+     int32 gid = 4 ;
+     LISTR showprize = 5 ;
+     LISTR prize = 6 ;
+}
+message Hd18cengshuData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 cengshu = 3 ;
+     LISTR reword = 4 ;
+     int32 zixuangid = 5 ;
+     int32 type = 6 ;
+}
+message Hd18choujiangData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     LISTR reword = 3 ;
+     int32 weight = 4 ;
+     int32 dajiang = 5 ;
+}
+message Hd18comData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+     LISTR prize = 5 ;
+}
+message Hd18libaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     string lbtype = 4 ;
+     LISTR diamprice = 5 ;
+     string proid = 6 ;
+     int32 rmbprice = 7 ;
+     int32 buynum = 8 ;
+     int32 freshtype = 9 ;
+     LISTR prize = 10 ;
+     int32 discount = 11 ;
+}
+message Hd18rankData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+    repeated int32 rank = 3 [packed = true];
+     LISTR prizes = 4 ;
+}
+message Hd18zixuanzuData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     int32 zixuanid = 4 ;
+     LISTR reword = 5 ;
+}
+message Hd19xyszcomData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+}
+message Hd19xyszrewordData {
+     int32 id = 1 ;
+     int32 rank = 2 ;
+     int32 gid = 3 ;
+     int32 dayturn = 4 ;
+     LISTR reword = 5 ;
+}
+message Hd1seventrialcomData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+     string valse = 5 ;
+}
+message Hd1seventrialpackData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string proid = 4 ;
+     int32 rmbshow = 5 ;
+     int32 rmbprice = 6 ;
+     LISTR diamshow = 7 ;
+     LISTR diamprice = 8 ;
+     int32 buynum = 9 ;
+     string shipingid = 10 ;
+     int32 packday = 11 ;
+     int32 freshtype = 12 ;
+     LISTR prize = 13 ;
+     int32 jfien = 14 ;
+     int32 discount = 15 ;
+}
+message Hd1seventrialpointsData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 pointsneed = 3 ;
+     LISTR prize = 4 ;
+}
+message Hd1seventrialtaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     int32 tasktype = 4 ;
+     int32 taskday = 5 ;
+     LISTR prize = 6 ;
+     int32 jfien = 7 ;
+     string desc = 8 ;
+}
+message Hd20sjbsbossData {
+     string id = 1 ;
+     string name = 2 ;
+     string pic = 3 ;
+     int32 begintime = 4 ;
+     int32 endtime = 5 ;
+     int32 gid = 6 ;
+     int32 groupid = 7 ;
+     int32 bufftype = 8 ;
+     int32 buffcondition = 9 ;
+     int32 guildtrialbuff = 10 ;
+     string buffdesc = 11 ;
+     LISTR prizes = 12 ;
+}
+message Hd20sjbscomData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+}
+message Hd20sjbsrankData {
+     int32 id = 1 ;
+    repeated int32 rank = 2 [packed = true];
+     int32 gid = 3 ;
+     LISTR prizes = 4 ;
+     int32 type = 5 ;
+}
+message Hd21tyzlbattlepassData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 nval = 3 ;
+     LISTR prizef = 4 ;
+     LISTR prizep = 5 ;
+}
+message Hd21tyzlcomData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 btype = 3 ;
+     int32 trigger = 4 ;
+     string proid = 5 ;
+     int32 price = 6 ;
+     int32 gid = 7 ;
+     int32 mail = 8 ;
+     string trgevent = 9 ;
+     LISTR onceprizep = 10 ;
+}
+message Hd22comData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+     LISTR prize = 5 ;
+}
+message Hd22libaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     string lbtype = 4 ;
+     LISTR diamprice = 5 ;
+     string proid = 6 ;
+     int32 rmbprice = 7 ;
+     int32 buynum = 8 ;
+     int32 freshtype = 9 ;
+     int32 jfien = 10 ;
+     LISTR prize = 11 ;
+     int32 discount = 12 ;
+}
+message Hd22rankData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+    repeated int32 rank = 3 [packed = true];
+     LISTR prizes = 4 ;
+}
+message Hd22scopedropData {
+     string id = 1 ;
+     int32 tasktype = 2 ;
+    repeated int32 cond = 3 [packed = true];
+     int32 gid = 4 ;
+     string name = 5 ;
+     string scope = 6 ;
+     int32 maxnum = 7 ;
+     int32 everytime = 8 ;
+     int32 chance = 9 ;
+     int32 jump = 10 ;
+}
+message Hd22taskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     int32 tasktype = 4 ;
+     LISTR prize = 5 ;
+     int32 jfien = 6 ;
+     string desc = 7 ;
+}
+message Hd22zhanlinData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 nval = 3 ;
+     int32 exp = 4 ;
+     LISTR prizef = 5 ;
+     LISTR prizep = 6 ;
+     LISTR prizep2 = 7 ;
+}
+message Hd23zglbgropData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     int32 typeid = 4 ;
+     string bg = 5 ;
+     string slogan = 6 ;
+     string showicon = 7 ;
+}
+message Hd23zglblibaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     int32 typeid = 4 ;
+     int32 gid = 5 ;
+     string proid = 6 ;
+     int32 rmbprice = 7 ;
+     int32 buynum = 8 ;
+     int32 openday = 9 ;
+     LISTR prize = 10 ;
+     string Unlock = 11 ;
+     string icon = 12 ;
+}
+message Hd24comData {
+     string id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 val = 4 ;
+    repeated int32 vals = 5 [packed = true];
+     LISTR prizes = 6 ;
+     LISTA attr = 7 ;
+}
+message Hd24jsxflibaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     int32 gid = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     string tag = 10 ;
+}
+message Hd24jsxfrankData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+    repeated int32 rank = 3 [packed = true];
+     LISTR prizes = 4 ;
+}
+message Hd24jsxftaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     LISTR prize = 4 ;
+     int32 tasktype = 5 ;
+     string desc = 6 ;
+     int32 prizenum = 7 ;
+}
+message Hd25zzhllibaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     int32 type = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     string Unlock = 10 ;
+}
+message Hd26openrankcomData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string type = 3 ;
+     int32 libao = 4 ;
+}
+message Hd26openranklibaoData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string libao = 3 ;
+     string name = 4 ;
+     string fresh = 5 ;
+     int32 buymax = 6 ;
+     string proid = 7 ;
+     int32 price = 8 ;
+     LISTR diamprice = 9 ;
+     LISTR prize = 10 ;
+}
+message Hd26openrankprizeData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+    repeated int32 rank = 4 [packed = true];
+     LISTR prizes = 5 ;
+}
+message Hd27lianxuData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 gear = 3 ;
+     int32 paynum = 4 ;
+     int32 day = 5 ;
+     LISTR prizep = 6 ;
+}
+message Hd29comData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string key = 3 ;
+     string proid = 4 ;
+     int32 price = 5 ;
+     int32 mail = 6 ;
+}
+message Hd29prizeData {
+     int32 id = 1 ;
+     int32 loginday = 2 ;
+     string gname = 3 ;
+     int32 gid = 4 ;
+     LISTR freeprize = 5 ;
+     LISTR prize = 6 ;
+}
+message Hd2lbmmcomData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+     LISTR valse = 5 ;
+}
+message Hd2lbmmpackData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     int32 buynum = 6 ;
+     int32 freshtype = 7 ;
+     int32 jfien = 8 ;
+     LISTR prize = 9 ;
+     int32 discount = 10 ;
+}
+message Hd2lbmmtaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     int32 tasktype = 4 ;
+     LISTR prize = 5 ;
+     int32 jfien = 6 ;
+     string desc = 7 ;
+}
+message Hd2lbmmzhanlinData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 nval = 3 ;
+     LISTR prizef = 4 ;
+     LISTR prizep = 5 ;
+}
+message Hd30dbjlData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 dblx = 3 ;
+    repeated int32 rank = 4 [packed = true];
+     LISTR prizes = 5 ;
+}
+message Hd31comData {
+     string key = 1 ;
+     int32 gid = 2 ;
+     int32 value = 3 ;
+     LISTR prize = 4 ;
+}
+message Hd31libaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     int32 type = 4 ;
+     string lbtype = 5 ;
+     LISTR diamprice = 6 ;
+     string proid = 7 ;
+     int32 rmbprice = 8 ;
+     int32 buynum = 9 ;
+     int32 jfien = 10 ;
+     string Unlock = 11 ;
+     LISTR prize = 12 ;
+     int32 freshtype = 13 ;
+     int32 discount = 14 ;
+     int32 show = 15 ;
+}
+message Hd31rankData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+    repeated int32 rank = 3 [packed = true];
+     LISTR prizes = 4 ;
+}
+message Hd31scopedropData {
+     string id = 1 ;
+     int32 tasktype = 2 ;
+    repeated int32 cond = 3 [packed = true];
+     int32 gid = 4 ;
+     string name = 5 ;
+     string scope = 6 ;
+     int32 maxnum = 7 ;
+     int32 everytime = 8 ;
+     int32 chance = 9 ;
+     int32 jump = 10 ;
+}
+message Hd31taskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     int32 tasktype = 4 ;
+     LISTR prize = 5 ;
+     int32 jfien = 6 ;
+     string desc = 7 ;
+}
+message Hd31zhanlinData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 type = 3 ;
+     int32 exp = 4 ;
+     LISTR prizef = 5 ;
+}
+message Hd32leijiData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 target = 3 ;
+     LISTR reword = 4 ;
+}
+message Hd32libaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     string lbtype = 4 ;
+     LISTR diamprice = 5 ;
+     string proid = 6 ;
+     int32 rmbprice = 7 ;
+     int32 buynum = 8 ;
+     int32 jfien = 9 ;
+     string Unlock = 10 ;
+     LISTR prize = 11 ;
+     string show = 12 ;
+}
+message Hd33libaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     int32 gid = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     string tag = 10 ;
+}
+message Hd33taskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     int32 tasktype = 4 ;
+     LISTR prize = 5 ;
+     string desc = 6 ;
+}
+message Hd34activityshopcomData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string key = 3 ;
+    repeated int32 vals = 4 [packed = true];
+     string str = 5 ;
+     string explain = 6 ;
+}
+message Hd34activityshopData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     LISTR item = 4 ;
+     LISTR price = 5 ;
+     int32 buynum = 6 ;
+     int32 freshtype = 7 ;
+}
+message Hd35hdzlbattlepassData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 nval = 3 ;
+     LISTR prizef = 4 ;
+     LISTR prizep = 5 ;
+}
+message Hd35hdzlcomData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string proid = 3 ;
+     int32 prize = 4 ;
+     int32 gid = 5 ;
+     int32 mailid1 = 6 ;
+     int32 shuomingid = 7 ;
+}
+message Hd35hdzltaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     int32 tasktype = 4 ;
+     LISTR prize = 5 ;
+     int32 jfien = 6 ;
+     string desc = 7 ;
+}
+message Hd36dbqbcomData {
+     string id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+    repeated int32 vals = 5 [packed = true];
+}
+message Hd36targetData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 target = 3 ;
+     LISTR reword = 4 ;
+}
+message Hd37mdzycomData {
+     string id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+    repeated int32 vals = 5 [packed = true];
+}
+message Hd37mdzylibaoData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     int32 xiaohaocishu = 6 ;
+     LISTR prize = 7 ;
+}
+message Hd37mdzyzixuanData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 zixuanid = 3 ;
+     LISTR reword = 4 ;
+}
+message Hd38qfzkcomData {
+     string id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+    repeated int32 vals = 5 [packed = true];
+}
+message Hd38qfzklibaoData {
+     string libao = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     int32 freshtype = 4 ;
+     int32 xiajilibao = 5 ;
+     int32 libaozu = 6 ;
+     string proid = 7 ;
+     int32 price = 8 ;
+     LISTR prize = 9 ;
+     int32 zhekou = 10 ;
+}
+message Hd39djthlibaoData {
+     string libao = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string text = 4 ;
+     string fresh = 5 ;
+     int32 buymax = 6 ;
+     string proid = 7 ;
+     int32 price = 8 ;
+     LISTR prize = 9 ;
+     int32 zhekou = 10 ;
+    repeated string com = 11 [packed = false];
+     int32 type = 12 ;
+}
+message Hd3leijiData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 paynum = 3 ;
+     int32 freshtype = 4 ;
+     LISTR prizep = 5 ;
+}
+message Hd40comData {
+     string id = 1 ;
+     string key = 2 ;
+     int32 gid = 3 ;
+     int32 value = 4 ;
+    repeated int32 vals = 5 [packed = true];
+}
+message Hd40libaoData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     int32 itemid = 4 ;
+     int32 itemsum = 5 ;
+     string proid = 6 ;
+     int32 payprice = 7 ;
+     int32 buynum = 8 ;
+}
+message Hd40randData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 itemid = 3 ;
+     string wenben = 4 ;
+     int32 rewordmultiple = 5 ;
+     int32 power = 6 ;
+     int32 geilimt = 7 ;
+}
+message Hd41sanxuan1Data {
+     string id = 1 ;
+     int32 gid = 2 ;
+     int32 giftgrop = 3 ;
+     string name = 4 ;
+     LISTR prize = 5 ;
+     LISTR lideprize = 6 ;
+     string proid = 7 ;
+     int32 rmbprice = 8 ;
+     string zhenshijiage = 9 ;
+     string text1 = 10 ;
+     int32 mailid = 11 ;
+     LISTR mailprize = 12 ;
+     int32 time = 13 ;
+}
+message Hd42yhqdcjtaskData {
+     int32 id = 1 ;
+     int32 lunci = 2 ;
+     LISTR prize = 3 ;
+     string desc = 4 ;
+     int32 gid = 5 ;
+     int32 lunshu = 6 ;
+}
+message Hd42yhqdcomData {
+     int32 id = 1 ;
+     string key = 2 ;
+    repeated int32 value = 3 [packed = true];
+     LISTR prize = 4 ;
+     string wenben = 5 ;
+     int32 gid = 6 ;
+}
+message Hd42yhqdfyhData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 itemid = 3 ;
+     int32 groupid = 4 ;
+     bool isnotice = 5 ;
+     bool islog = 6 ;
+     LISTR watchreward = 7 ;
+     LISTR pointreward = 8 ;
+     int32 gid = 9 ;
+}
+message Hd42yhqdfyhjcData {
+     int32 id = 1 ;
+     int32 groupid = 2 ;
+     LISTR rewards = 3 ;
+     int32 weight = 4 ;
+     int32 gid = 5 ;
+}
+message Hd42yhqdfyhrankData {
+     int32 id = 1 ;
+    repeated int32 rank = 2 [packed = true];
+     LISTR prizes = 3 ;
+     int32 requirement = 4 ;
+     int32 gid = 5 ;
+}
+message Hd42yhqdlbData {
+     string id = 1 ;
+     string name = 2 ;
+     string lbtype = 3 ;
+     LISTR diamprice = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     int32 gid = 10 ;
+}
+message Hd42yhqdxylistData {
+     string id = 1 ;
+     LISTR reword = 2 ;
+     int32 weight = 3 ;
+     LISTR dajiang = 4 ;
+     int32 gid = 5 ;
+}
+message Hd42yhqdzlData {
+     string id = 1 ;
+     int32 nval = 2 ;
+     LISTR prizef = 3 ;
+     LISTR prizep = 4 ;
+     int32 gid = 5 ;
+}
+message Hd42yhqsignData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     LISTR prize = 3 ;
+     string desc = 4 ;
+     int32 gid = 5 ;
+}
+message Hd42yhqtaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 taskday = 3 ;
+     LISTR prize = 4 ;
+     string desc = 5 ;
+     int32 gid = 6 ;
+}
+message Hd43jkdhcomData {
+     int32 id = 1 ;
+    repeated int32 value = 2 [packed = true];
+     string valse = 3 ;
+     string valse1 = 4 ;
+     LISTR price = 5 ;
+     int32 gid = 6 ;
+}
+message Hd43jkdhdhData {
+     int32 id = 1 ;
+     LISTR type = 2 ;
+     LISTR item = 3 ;
+     string name = 4 ;
+     int32 gid = 5 ;
+}
+message Hd43jkdhleichongData {
+     int32 id = 1 ;
+     int32 paynum = 2 ;
+     LISTR prizep = 3 ;
+     int32 cond = 4 ;
+     int32 gid = 5 ;
+}
+message Hd43jkdhlianchongData {
+     int32 id = 1 ;
+     int32 gear = 2 ;
+     int32 paynum = 3 ;
+     int32 day = 4 ;
+     LISTR prizep = 5 ;
+     int32 gid = 6 ;
+}
+message Hd43jkdhlibaoData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string proid = 3 ;
+     string lbtype = 4 ;
+     LISTR diamprice = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     int32 gid = 10 ;
+     int32 show = 11 ;
+}
+message Hd43jkdhqiandaoData {
+     int32 id = 1 ;
+     int32 loginday = 2 ;
+     LISTR prize = 3 ;
+     int32 gid = 4 ;
+}
+message Hd43jkdhshopData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 shoptype = 3 ;
+     int32 sort = 4 ;
+     LISTR item = 5 ;
+     LISTR price = 6 ;
+     int32 buymax = 7 ;
+     int32 buynum = 8 ;
+     int32 freshtype = 9 ;
+     int32 buycondition = 10 ;
+     int32 gid = 11 ;
+}
+message Hd43jkdhtaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     string desc = 3 ;
+     int32 freshtype = 4 ;
+     int32 gid = 5 ;
+     LISTR prize = 6 ;
+}
+message Hd43jkdhzlData {
+     string id = 1 ;
+     int32 nval = 2 ;
+     LISTR prizef = 3 ;
+     LISTR prizep = 4 ;
+     int32 gid = 5 ;
+}
+message Hd44bossData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 heroid = 3 ;
+     int32 gid = 4 ;
+     int32 groupid = 5 ;
+     int32 begintime = 6 ;
+     int32 endtime = 7 ;
+     string buffdesc = 8 ;
+}
+message Hd44bossrwData {
+     int32 id = 1 ;
+    repeated int32 rank = 2 [packed = true];
+     int32 gid = 3 ;
+     LISTR prizes = 4 ;
+}
+message Hd44foodcomData {
+     int32 id = 1 ;
+     string key = 2 ;
+    repeated int32 value = 3 [packed = true];
+     LISTR prize = 4 ;
+     string wenben = 5 ;
+     int32 gid = 6 ;
+}
+message Hd44fooddaygiftData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string proid = 3 ;
+     string lbtype = 4 ;
+     LISTR diamprice = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     int32 gid = 10 ;
+}
+message Hd44foodjieduanData {
+     int32 id = 1 ;
+     int32 jieduan = 2 ;
+     int32 gid = 3 ;
+     int32 drawnum = 4 ;
+     LISTR reword = 5 ;
+     string desc = 6 ;
+}
+message Hd44foodmakeData {
+     int32 id = 1 ;
+     int32 foodid = 2 ;
+     string foodname = 3 ;
+     int32 quality = 4 ;
+     int32 weight = 5 ;
+     map<string, int32> shicai = 6 ;
+    repeated int32 shicaigroup = 7 [packed = true];
+     int32 gid = 8 ;
+}
+message Hd44foodmakerwData {
+     int32 id = 1 ;
+     int32 jieduan = 2 ;
+     int32 gid = 3 ;
+     int32 makecounting = 4 ;
+     LISTR reword = 5 ;
+     int32 freshtype = 6 ;
+}
+message Hd44foodshopData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 shoptype = 3 ;
+     int32 sort = 4 ;
+     LISTR item = 5 ;
+     LISTR price = 6 ;
+     int32 buymax = 7 ;
+     int32 buynum = 8 ;
+     int32 freshtype = 9 ;
+     int32 buycondition = 10 ;
+     int32 gid = 11 ;
+}
+message Hd44foodspecialgiftData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 buymax = 3 ;
+     string proid = 4 ;
+     string lbtype = 5 ;
+     LISTR diamprice = 6 ;
+     int32 rmbprice = 7 ;
+     LISTR prize = 8 ;
+     string des = 9 ;
+     int32 outputtime = 10 ;
+     LISTR itemoutput = 11 ;
+     int32 bossbuff = 12 ;
+     int32 gid = 13 ;
+}
+message Hd44foodtaskData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 jieduan = 3 ;
+     LISTR reword = 4 ;
+     string desc = 5 ;
+     int32 cond = 6 ;
+     int32 order = 7 ;
+}
+message Hd44foodtasteData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 gid = 3 ;
+     int32 integral = 4 ;
+     int32 itemid = 5 ;
+     int32 droplist = 6 ;
+     int32 openmax = 7 ;
+     string description = 8 ;
+}
+message Hd44foodtasterwData {
+     int32 id = 1 ;
+     int32 target = 2 ;
+     LISTR reward = 3 ;
+     bool islastprice = 4 ;
+     int32 gid = 5 ;
+}
+message Hd46freegiftData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     int32 buynum = 6 ;
+     int32 freshtype = 7 ;
+     int32 zxgroup1 = 8 ;
+     int32 zxgroup2 = 9 ;
+     int32 openday = 10 ;
+}
+message Hd46freegiftgroupData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 zxgroup = 3 ;
+     LISTR prize = 4 ;
+     int32 gid = 5 ;
+}
+message Hd4lnbgchoujiangData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     LISTR need = 3 ;
+     int32 bdnum = 4 ;
+    repeated string bddrop = 5 [packed = false];
+    repeated int32 droppmd = 6 [packed = true];
+}
+message Hd4lnbgjiangchiData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     int32 xuhao = 4 ;
+     LISTR prize = 5 ;
+     int32 weight = 6 ;
+     int32 showweight = 7 ;
+     int32 num = 8 ;
+     int32 getlimit = 9 ;
+}
+message Hd4lnbglibaoData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     LISTR diamprice = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     int32 discount = 10 ;
+}
+message Hd4lnbgtaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     LISTR prize = 4 ;
+     string desc = 5 ;
+}
+message Hd5xgData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     int32 buynum = 6 ;
+     int32 freshtype = 7 ;
+     LISTR prize = 8 ;
+    repeated KV opencond = 9 [packed = false];
+     int32 gid = 10 ;
+}
+message Hd6hblibaoData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     string proid = 4 ;
+     string lbtype = 5 ;
+     LISTR diamprice = 6 ;
+     int32 rmbprice = 7 ;
+     int32 buynum = 8 ;
+     int32 freshtype = 9 ;
+     LISTR prize = 10 ;
+    repeated KV opencond = 11 [packed = false];
+     int32 gid = 12 ;
+}
+message Hd6hbtaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     bool luncilast = 4 ;
+     int32 lunci = 5 ;
+     LISTR prize = 6 ;
+     string desc = 7 ;
+}
+message Hd7zxsxData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     LISTR freereward = 4 ;
+     int32 isoptional = 5 ;
+     string proid = 6 ;
+     int32 rmbprice = 7 ;
+     int32 buynum = 8 ;
+     int32 star = 9 ;
+     int32 freshtype = 10 ;
+     LISTR prize = 11 ;
+     int32 gid = 12 ;
+}
+message Hd8lckstaskData {
+     int32 id = 1 ;
+     int32 taskid = 2 ;
+     int32 gid = 3 ;
+     LISTR prize = 4 ;
+     string desc = 5 ;
+}
+message Hd9xsdhcomData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string key = 3 ;
+    repeated int32 vals = 4 [packed = true];
+     string str = 5 ;
+     string explain = 6 ;
+}
+message Hd9xsdhshopData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     LISTR item = 4 ;
+     LISTR price = 5 ;
+     int32 buymax = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     int32 discount = 9 ;
+}
+message HdmanageData {
+     int64 id = 1 ;
+     string name = 2 ;
+     string intr = 3 ;
+     string img = 4 ;
+     int32 themeid = 5 ;
+     int32 htype = 6 ;
+     int32 ttype = 7 ;
+     int32 stype = 8 ;
+     int32 gid = 9 ;
+     string showtime = 10 ;
+     int64 stime = 11 ;
+     int64 etime = 12 ;
+     int64 rtime = 13 ;
+    repeated KV opencond = 14 [packed = false];
+     string Entrance = 15 ;
+     string uiname = 16 ;
+     int32 column = 17 ;
+     bool iscounttype = 18 ;
+     bool daojishi = 19 ;
+}
+message HdshowData {
+     int32 id = 1 ;
+     int32 hdgid = 2 ;
+     LISTR itemshow = 3 ;
+}
+message HdtaskData {
+     int32 id = 1 ;
+     int32 hdid = 2 ;
+     bool inittype = 3 ;
+     int32 trigger = 4 ;
+    repeated int32 cond = 5 [packed = true];
+     int32 value = 6 ;
+     string desc = 7 ;
+     bool stat = 8 ;
+     int32 jump = 9 ;
+     string desctype = 10 ;
+     int32 freshtype = 11 ;
+}
+message HeroactionData {
+     int32 id = 1 ;
+     int32 attackall = 2 ;
+    repeated int32 attackhit = 3 [packed = true];
+     int32 skillall = 4 ;
+    repeated int32 skillhit = 5 [packed = true];
+}
+message HeroattrData {
+     string id = 1 ;
+     string key = 2 ;
+     string name = 3 ;
+     int32 type = 4 ;
+     int32 displaytype = 5 ;
+     int32 lv = 6 ;
+     int64 ms = 7 ;
+     string desc = 8 ;
+}
+message HerobackData {
+     int32 id = 1 ;
+     int32 star = 2 ;
+     int32 camp = 3 ;
+     int32 heronum = 4 ;
+     LISTS price = 5 ;
+}
+message HerocampData {
+     int32 camp = 1 ;
+     bool usesharelv = 2 ;
+     bool uselink = 3 ;
+     bool usesoul = 4 ;
+}
+message HeroData {
+     int32 id = 1 ;
+     bool isgin = 2 ;
+     string name = 3 ;
+     string desc = 4 ;
+     int32 occ = 5 ;
+     int32 camp = 6 ;
+     int32 quality = 7 ;
+     int32 stagegid = 8 ;
+     map<string, int32> intiattr = 9 ;
+     int32 attack = 10 ;
+     int32 attackdrop = 11 ;
+     int32 energy = 12 ;
+     int32 minenergy = 13 ;
+     int32 energydrop = 14 ;
+     int32 talent = 15 ;
+     int32 generalSoul = 16 ;
+     int32 potential = 17 ;
+     int32 piece = 18 ;
+     int32 model = 19 ;
+     string icon = 20 ;
+     map<string, int32> intiattrgrow = 21 ;
+     bool sex = 22 ;
+     LISTR pbprizes = 23 ;
+     string talenticon = 24 ;
+     int32 scovalue = 25 ;
+     string talk = 26 ;
+     string des = 27 ;
+     int32 dressupid = 28 ;
+     int32 soundid = 29 ;
+     int32 atksoundid = 30 ;
+     int32 skillsoundid = 31 ;
+     int32 hitsoundid = 32 ;
+     int32 deadid = 33 ;
+     int32 compmark = 34 ;
+     int32 catalogmodule = 35 ;
+     int32 catalogsort = 36 ;
+     int32 yinghunid = 37 ;
+}
+message HerogodguideData {
+     int32 soullv = 1 ;
+     map<string, int64> pbattr = 2 ;
+     LISTR starprizes = 3 ;
+}
+message HeroguideData {
+     int32 star = 1 ;
+     map<string, int64> pbattr = 2 ;
+     LISTR starprizes = 3 ;
+}
+message HeroicbattleData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     string rank = 3 ;
+     string battlefield = 4 ;
+     string icon = 5 ;
+     int32 dangroup = 6 ;
+     int32 upgrades = 7 ;
+     int32 downgrades = 8 ;
+     int32 standbymode = 9 ;
+     int32 npcgroupid = 10 ;
+     LISTR rewardone = 11 ;
+     LISTR rewardtwo = 12 ;
+}
+message HeroitemData {
+     int32 id = 1 ;
+     int32 hid = 2 ;
+     int32 star = 3 ;
+     int32 type = 4 ;
+}
+message HerolvlimitData {
+     int32 id = 1 ;
+     int32 order = 2 ;
+     int32 levellimit = 3 ;
+     int32 needlevel = 4 ;
+}
+message HerolvupneedData {
+     int32 lv = 1 ;
+     LISTR price = 2 ;
+}
+message HeropotentialData {
+     int32 potentialid = 1 ;
+     int32 potentialgroupid = 2 ;
+     int32 position = 3 ;
+     int32 skillid = 4 ;
+}
+message HeropotentialgroupData {
+     string id = 1 ;
+     int32 needstar = 2 ;
+     LISTL potentiald = 3 ;
+     string desc = 4 ;
+}
+message HerosoulData {
+     int32 id = 1 ;
+     int32 hid = 2 ;
+     int32 lv = 3 ;
+     string name = 4 ;
+     string subscript = 5 ;
+     string icon = 6 ;
+     int32 price = 7 ;
+    repeated int32 skill = 8 [packed = true];
+     string desc = 9 ;
+     map<string, int32> attr = 10 ;
+}
+message HerostageData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 stage = 3 ;
+     map<string, int32> attr = 4 ;
+     int32 maxlevel = 5 ;
+     int32 growrate = 6 ;
+}
+message HerostageneedData {
+     int32 stage = 1 ;
+     int32 lv = 2 ;
+     LISTR price = 3 ;
+}
+message HerostarData {
+     int32 id = 1 ;
+     int32 star = 2 ;
+     int32 starstage = 3 ;
+     bool isawaken = 4 ;
+     int32 frame = 5 ;
+     int32 maxlevel = 6 ;
+     int32 maxstage = 7 ;
+    repeated RC selfneed = 8 [packed = false];
+    repeated RC dfneed = 9 [packed = false];
+    repeated RC otherneed = 10 [packed = false];
+     LISTR itmeneed = 11 ;
+     int32 attrawake = 12 ;
+     map<string, int32> attr = 13 ;
+     map<string, int32> intiattr = 14 ;
+     map<string, int64> pbattr = 15 ;
+     LISTR starprizes = 16 ;
+     string starname = 17 ;
+}
+message HerotalentData {
+     int32 id = 1 ;
+     int32 hid = 2 ;
+     bool ntype = 3 ;
+     int32 nval = 4 ;
+     LISTA attr = 5 ;
+    repeated int32 skill = 6 [packed = true];
+     int32 order = 7 ;
+     bool show = 8 ;
+     string desc = 9 ;
+}
+message HuqgbuyData {
+     int32 num = 1 ;
+     LISTR price = 2 ;
+}
+message HuworkerData {
+     int32 id = 1 ;
+     int32 workernum = 2 ;
+}
+message InitialspiritData {
+     int32 id = 1 ;
+     string spiritid = 2 ;
+     string spiritname = 3 ;
+     string spiritpic = 4 ;
+     string spiriticon = 5 ;
+     int32 quality = 6 ;
+     int32 spirittype = 7 ;
+     int32 typemin = 8 ;
+     int32 initiallevel = 9 ;
+     int32 unlocklevel = 10 ;
+     int32 unlockdays = 11 ;
+     LISTR unlockcons = 12 ;
+}
+message ItemData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     int32 subtype = 3 ;
+     string name = 4 ;
+     string desc = 5 ;
+     int32 frame = 6 ;
+     int32 star = 7 ;
+     int32 debrismark = 8 ;
+     int32 compmark = 9 ;
+     int32 paging = 10 ;
+     int32 special = 11 ;
+     int32 sort = 12 ;
+     int32 button = 13 ;
+     int32 lotteryid = 14 ;
+     string icon = 15 ;
+     string coinicon = 16 ;
+     int32 pmax = 17 ;
+     LISTR price = 18 ;
+     LISTI lotteryid2 = 19 ;
+     LISTS partid = 20 ;
+     int32 jumpid = 21 ;
+    repeated RC breakdown = 22 [packed = false];
+     int32 quality = 23 ;
+     int32 isshow = 24 ;
+     int32 ishexin = 25 ;
+}
+message ItemgainData {
+     int32 id = 1 ;
+     string icon = 2 ;
+     string txt = 3 ;
+     string index = 4 ;
+     int32 condition = 5 ;
+     int32 activity = 6 ;
+     int32 activity_1 = 7 ;
+     int32 page = 8 ;
+}
+message Jjc64commonData {
+     int32 id = 1 ;
+    repeated int32 vals = 2 [packed = true];
+}
+message Jjc64descData {
+     int32 id = 1 ;
+     int32 desctype = 2 ;
+     int32 desctime1 = 3 ;
+     int32 desctime2 = 4 ;
+     string rankdesc = 5 ;
+}
+message Jjc64jingcaiData {
+     int32 id = 1 ;
+     int32 num = 2 ;
+     LISTR prizes = 3 ;
+}
+message JjcawardData {
+     int32 id = 1 ;
+     int32 awardtype = 2 ;
+     int32 awardcond = 3 ;
+     LISTR prizes = 4 ;
+}
+message JjccommonData {
+     int32 id = 1 ;
+    repeated int32 vals = 2 [packed = true];
+    repeated RC prizes = 3 [packed = false];
+}
+message JjcselectData {
+     int32 id = 1 ;
+     int32 maxrank = 2 ;
+     int32 minrank = 3 ;
+     int32 maxselect = 4 ;
+     int32 minselect = 5 ;
+     int32 robort = 6 ;
+}
+message KV {
+     string Key = 1 ;
+     int32 Val = 2 ;
+}
+message LanguageData {
+     int32 id = 1 ;
+     string text = 2 ;
+}
+message LevelData {
+     int32 id = 1 ;
+     bool guide = 2 ;
+     int32 maintype = 3 ;
+     int32 levletype = 4 ;
+     int32 levelnext = 5 ;
+     int32 levelindex = 6 ;
+     int32 chapterindex = 7 ;
+     int32 maxround = 8 ;
+     int32 nextlevel = 9 ;
+     int32 alevel = 10 ;
+     int32 groupid = 11 ;
+     string levelname = 12 ;
+     string chaptername = 13 ;
+     LISTR levelprizes = 14 ;
+    repeated int32 reinforcements = 15 [packed = true];
+     int32 order = 16 ;
+}
+message LevelmasterData {
+     int32 masterid = 1 ;
+     int32 masterlevel = 2 ;
+     int32 mastertype = 3 ;
+     int32 cond = 4 ;
+     int32 cond2 = 5 ;
+     string qualitydesc = 6 ;
+     map<string, int64> intiattr = 7 ;
+}
+message LevelstprizeData {
+     int32 id = 1 ;
+     int32 mapid = 2 ;
+     LISTR prize = 3 ;
+}
+message LI {
+     int64 L = 1 ;
+     int32 V = 2 ;
+}
+message LineupaddData {
+     int32 id = 1 ;
+     string icon = 2 ;
+     int32 crolenum = 3 ;
+     int32 cnum = 4 ;
+     map<string, int64> attr = 5 ;
+     string doc = 6 ;
+     string txt1 = 7 ;
+     string txt2 = 8 ;
+     string name = 9 ;
+     int32 quality = 10 ;
+}
+message LineupData {
+     string id = 1 ;
+     int32 type = 2 ;
+     int32 sort = 3 ;
+     int32 openlevel = 4 ;
+     string desc = 5 ;
+}
+message LingzhuattrData {
+     int32 lingzhuid = 1 ;
+     string name = 2 ;
+     map<string, int64> intiattr = 3 ;
+}
+message LingzhucomponentData {
+     int32 id = 1 ;
+     int32 lingzhuid = 2 ;
+     string cpname = 3 ;
+     int32 grade = 4 ;
+     int32 type = 5 ;
+     int32 stars = 6 ;
+     int32 deplete = 7 ;
+     int32 nextid = 8 ;
+     int32 Probability = 9 ;
+}
+message LISTA {
+    repeated ATTR V = 1 [packed = false];
+}
+message LISTI {
+    repeated int32 V = 1 [packed = true];
+}
+message LISTK {
+    repeated KV V = 1 [packed = false];
+}
+message LISTL {
+    repeated int64 V = 1 [packed = true];
+}
+message LISTM {
+    repeated MG V = 1 [packed = false];
+}
+message LISTP {
+    repeated POS Val = 1 [packed = false];
+}
+message LISTR {
+    repeated RC V = 1 [packed = false];
+}
+message LISTS {
+    repeated string V = 1 [packed = false];
+}
+message LISTW {
+    repeated WIG V = 1 [packed = false];
+}
+message MailData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string name = 3 ;
+     string icon = 4 ;
+     string text = 5 ;
+     string sender = 6 ;
+     int64 lifespan = 7 ;
+}
+message MaintableData {
+     string id = 1 ;
+     LISTI coordinate = 2 ;
+     int32 monstergroup = 3 ;
+}
+message MarqueeData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string key = 3 ;
+    repeated int32 sendcond = 4 [packed = true];
+    repeated int32 sendcondext = 5 [packed = true];
+    repeated KV cond = 6 [packed = false];
+     string content = 7 ;
+}
+message MartialarcomData {
+     string key = 1 ;
+    repeated int32 ints = 2 [packed = true];
+}
+message MartialartsrewardData {
+     int32 id = 1 ;
+     string rank = 2 ;
+     LISTR reward = 3 ;
+}
+message MartialartsvalueData {
+     int32 id = 1 ;
+     int32 value1 = 2 ;
+     int32 value2 = 3 ;
+     int32 value3 = 4 ;
+     int32 value4 = 5 ;
+     int32 value5 = 6 ;
+     int32 value6 = 7 ;
+     int32 value7 = 8 ;
+     int32 value8 = 9 ;
+     LISTR value9 = 10 ;
+     int32 value10 = 11 ;
+     LISTR value11 = 12 ;
+}
+message MartialartszqrewardData {
+     int32 id = 1 ;
+     LISTR reward = 2 ;
+}
+message MartialbossgroupData {
+     int32 id = 1 ;
+     int32 npcgroupid = 2 ;
+     string bossname = 3 ;
+     int32 round = 4 ;
+     int32 coefficientmin = 5 ;
+     int32 coefficientmax = 6 ;
+}
+message MartialrewardData {
+     int32 id = 1 ;
+     int64 harm = 2 ;
+     int32 sort = 3 ;
+     LISTR reward = 4 ;
+}
+message MG {
+     int32 ID = 1 ;
+     int32 POS = 2 ;
+}
+message ModelData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string name = 3 ;
+     string modelid = 4 ;
+    repeated float zoomb = 5 [packed = true];
+    repeated float zooms = 6 [packed = true];
+    repeated int32 modeldev = 7 [packed = true];
+    repeated float zoomzh = 8 [packed = true];
+     string waiteffect = 9 ;
+    repeated float effectzooms = 10 [packed = true];
+    repeated int32 effectdev = 11 [packed = true];
+}
+message MonstertableData {
+     int32 id = 1 ;
+     int32 monstergroup = 2 ;
+     int32 npcgroupid = 3 ;
+     string icon = 4 ;
+     string monstername = 5 ;
+     int32 monIdx = 6 ;
+     int32 type = 7 ;
+     int32 monstertype = 8 ;
+     int32 coefficientmin = 9 ;
+     int32 coefficientmax = 10 ;
+     int32 weight = 11 ;
+     LISTR reward = 12 ;
+}
+message MrthlibaoData {
+     string libao = 1 ;
+     string name = 2 ;
+     string text = 3 ;
+     string fresh = 4 ;
+     int32 buymax = 5 ;
+     string proid = 6 ;
+     int32 price = 7 ;
+     LISTR prize = 8 ;
+     int32 zhekou = 9 ;
+    repeated string com = 10 [packed = false];
+}
+message NpcartifactData {
+     int32 id = 1 ;
+     int32 petid = 2 ;
+     int32 star = 3 ;
+}
+message NpcData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int64 zhanli = 3 ;
+     int32 hid = 4 ;
+     int32 lv = 5 ;
+     int32 star = 6 ;
+     int32 mag = 7 ;
+     map<string, int64> attr = 8 ;
+    repeated int32 skill = 9 [packed = true];
+     int32 herosoullevel = 10 ;
+    repeated int32 artifactid = 11 [packed = true];
+     bool isboss = 12 ;
+     string desc = 13 ;
+}
+message NpcgroupData {
+     int32 gid = 1 ;
+    repeated MG ginfo = 2 [packed = false];
+    repeated int32 pet = 3 [packed = true];
+}
+message NpcpetData {
+     int32 id = 1 ;
+     int32 petid = 2 ;
+     int32 rank = 3 ;
+     int32 star = 4 ;
+     bool isawake = 5 ;
+     map<string, int64> attr = 6 ;
+     int32 shenghunlv = 7 ;
+}
+message OpencondData {
+     int32 id = 1 ;
+     string key = 2 ;
+     string uiname = 3 ;
+     string desc = 4 ;
+     bool ctype = 5 ;
+     int32 linkbpmod = 6 ;
+     map<string, int32> cond = 7 ;
+     int32 buttonshow = 8 ;
+     int32 tips = 9 ;
+     string icon = 10 ;
+     string tipshow = 11 ;
+}
+message OptionalData {
+     int32 id = 1 ;
+     int32 dwarid = 2 ;
+     string key = 3 ;
+     int32 gid = 4 ;
+     bool mainoptional = 5 ;
+     int32 optionalid = 6 ;
+     int32 itemid = 7 ;
+     int32 subpoolid = 8 ;
+     int64 num = 9 ;
+     string itemname = 10 ;
+     bool defaultchoose = 11 ;
+}
+message PassbarrierData {
+     int32 id = 1 ;
+     int32 barrierid = 2 ;
+     int32 wave = 3 ;
+     int32 buffid = 4 ;
+     int32 buffqua = 5 ;
+     int32 defgroup = 6 ;
+     LISTR firstprizes = 7 ;
+     LISTR prizes = 8 ;
+}
+message PayData {
+     int32 id = 1 ;
+     string editionid = 2 ;
+     string proid = 3 ;
+     int64 unitprice = 4 ;
+     string name = 5 ;
+     string show = 6 ;
+     string img = 7 ;
+     string tag = 8 ;
+     int32 buytype = 9 ;
+     int32 vipexp = 10 ;
+}
+message PetactionData {
+     int32 id = 1 ;
+     int32 skillall = 2 ;
+    repeated int32 skillhit = 3 [packed = true];
+     string skilleffect = 4 ;
+}
+message PetData {
+     int32 id = 1 ;
+     string name = 2 ;
+     bool awaken = 3 ;
+     int32 piece = 4 ;
+     int32 num = 5 ;
+     int32 itemid = 6 ;
+     int32 quality = 7 ;
+     int32 stagegid = 8 ;
+     int32 stargid = 9 ;
+     int32 skilldrop = 10 ;
+     map<string, int64> intiattr = 11 ;
+     map<string, int64> awakeintiattr = 12 ;
+     int32 explicit = 13 ;
+     int32 dneed = 14 ;
+     LISTR awneed = 15 ;
+     string portrait = 16 ;
+     int32 order = 17 ;
+     int32 pettype = 18 ;
+     bool ispetsoul = 19 ;
+     int32 isreject = 20 ;
+}
+message PetelixirbaseData {
+     string eid = 1 ;
+     LISTA attr = 2 ;
+     int32 itemid = 3 ;
+}
+message PetelixirData {
+     int32 stage = 1 ;
+     map<string, int32> upmap = 2 ;
+}
+message PetgiftData {
+     string id = 1 ;
+     int32 buycondtype = 2 ;
+     int32 buycond = 3 ;
+     bool ispay = 4 ;
+     string proid = 5 ;
+     LISTR diamprice = 6 ;
+     int32 price = 7 ;
+     string name = 8 ;
+     LISTR prize = 9 ;
+}
+message PetgroupData {
+     int32 id = 1 ;
+     int32 petgroup = 2 ;
+     int32 petid = 3 ;
+     string petname = 4 ;
+     string icon = 5 ;
+     string picture = 6 ;
+     int32 weight = 7 ;
+}
+message PetposData {
+     string pos = 1 ;
+     LISTK condv = 2 ;
+     string desc = 3 ;
+}
+message PetroundData {
+     int32 id = 1 ;
+     int32 petgroup = 2 ;
+     LISTR reward = 3 ;
+     int32 round = 4 ;
+}
+message PetskillData {
+     int32 id = 1 ;
+     int32 petid = 2 ;
+     int32 gid = 3 ;
+     int32 skilllevel = 4 ;
+     int32 skillid = 5 ;
+     int32 awakeskillid = 6 ;
+     LISTA specilprop = 7 ;
+     LISTA specilpropserver = 8 ;
+}
+message PetsoulData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     int32 soullevel = 4 ;
+     LISTR piecenum = 5 ;
+     int32 skillid = 6 ;
+}
+message PetstageData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 stage = 3 ;
+     map<string, int64> intiattr = 4 ;
+     string desc = 5 ;
+}
+message PetstarData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     bool needaw = 3 ;
+     int32 star = 4 ;
+    repeated ATTR starstagemap = 5 [packed = false];
+     int32 need = 6 ;
+}
+message PlaybtnData {
+     string key = 1 ;
+     string name = 2 ;
+     string icon = 3 ;
+     string uiname = 4 ;
+     int32 page = 5 ;
+     int32 column = 6 ;
+     map<string, int32> cond = 7 ;
+     string spine = 8 ;
+     LISTA weektime1 = 9 ;
+     LISTA weektime2 = 10 ;
+     LISTA weektime3 = 11 ;
+     int32 openday = 12 ;
+    repeated int32 opentime = 13 [packed = true];
+}
+message PlaylevelData {
+     int32 id = 1 ;
+     int32 levelmin = 2 ;
+     int32 levelmax = 3 ;
+}
+message PoolData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     int32 type = 4 ;
+     int32 subid = 5 ;
+}
+message POS {
+     int32 X = 1 ;
+     int32 Y = 2 ;
+}
+message PsvArgs {
+    repeated int32 Rands = 1 [packed = true];
+     int32 Pro = 2 ;
+     int32 Flag = 3 ;
+     int32 Cond = 4 ;
+}
+message QudaocomData {
+     string id = 1 ;
+     string qudao = 2 ;
+     string logo = 3 ;
+     string zizhi = 4 ;
+     string yonghuxieyi = 5 ;
+     string beianhao = 6 ;
+    repeated string vals = 7 [packed = false];
+     int32 isshowlogo = 8 ;
+     int32 isshowzizhi = 9 ;
+}
+message QyhcchengjiuData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     int32 maxrank = 3 ;
+     int32 minrank = 4 ;
+     LISTR prizes = 5 ;
+}
+message QyhccomData {
+     string id = 1 ;
+    repeated int32 ints = 2 [packed = true];
+     LISTR prizes = 3 ;
+}
+message QyhcnpcData {
+     int32 rank = 1 ;
+     int32 robot = 2 ;
+}
+message QyhcpipeiData {
+     int32 id = 1 ;
+     int32 playmaxrankrank = 2 ;
+     int32 playminrankrank = 3 ;
+    repeated int32 vals = 4 [packed = true];
+}
+message RandnameData {
+     int32 id = 1 ;
+     string prefix = 2 ;
+     string suffix = 3 ;
+}
+message RankawardData {
+     int32 id = 1 ;
+     int32 ranktype = 2 ;
+     int32 rankgroup = 3 ;
+     int32 numtype = 4 ;
+     int32 minrank = 5 ;
+     int32 maxrank = 6 ;
+     string txt = 7 ;
+     int32 mailid = 8 ;
+     LISTR prizes = 9 ;
+}
+message RankData {
+     string id = 1 ;
+     string desc = 2 ;
+     int32 ranktype = 3 ;
+     int32 tag = 4 ;
+     int32 order = 5 ;
+     int32 length = 6 ;
+     int32 openlv = 7 ;
+     string bottom = 8 ;
+     string textpic = 9 ;
+     string heropic = 10 ;
+     LISTR prizes = 11 ;
+}
+message RanklistData {
+     int32 id = 1 ;
+     string sortkey = 2 ;
+     string ranktypes = 3 ;
+     int64 n1 = 4 ;
+     string txt = 5 ;
+     LISTR prizes = 6 ;
+}
+message RankprizeData {
+     int32 id = 1 ;
+     int32 ranktype = 2 ;
+    repeated int32 rank = 3 [packed = true];
+     LISTR reward = 4 ;
+}
+message RC {
+     int32 T = 1 ;
+     int64 N = 2 ;
+}
+message RebatedjqData {
+     string id = 1 ;
+    repeated string qudao = 2 [packed = false];
+     string des = 3 ;
+}
+message RecycleData {
+     int32 sort = 1 ;
+     string funcionid = 2 ;
+     int32 openid = 3 ;
+     string spine = 4 ;
+     string des = 5 ;
+     int32 rule = 6 ;
+}
+message RewardmissioData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     string taskname = 3 ;
+     int32 enumeration = 4 ;
+     int32 mainconditions = 5 ;
+     int32 condition = 6 ;
+     LISTR reward = 7 ;
+     int32 buffid = 8 ;
+     int32 rewardvalue = 9 ;
+}
+message RobortgroupData {
+     int32 id = 1 ;
+     int32 gtype = 2 ;
+     int32 jjcscore = 3 ;
+     int64 showfight = 4 ;
+     int32 npcgroup = 5 ;
+     LISTS scoreshow = 6 ;
+}
+message RobotmatchData {
+     int32 id = 1 ;
+    repeated int32 coefficient = 2 [packed = true];
+    repeated int32 cardgroup = 3 [packed = true];
+     bool iswisecounsel = 4 ;
+     bool isartifact = 5 ;
+     bool ispet = 6 ;
+     bool isspirit = 7 ;
+}
+message RobotnpcData {
+     int32 id = 1 ;
+    repeated MG ginfo = 2 [packed = false];
+}
+message RoleData {
+     int32 id = 1 ;
+     string name = 2 ;
+}
+message RolelvData {
+     int32 lv = 1 ;
+     int32 exp = 2 ;
+}
+message RolelvmailData {
+     string id = 1 ;
+    repeated string ver = 2 [packed = false];
+     int32 lv = 3 ;
+     LISTR prize = 4 ;
+}
+message RuleData {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     int32 row = 3 ;
+     string instruction = 4 ;
+}
+message RuneData {
+     int32 runeid = 1 ;
+     string runeposition = 2 ;
+     string runetyps = 3 ;
+     int32 quality = 4 ;
+     int32 star = 5 ;
+     int64 attr = 6 ;
+     int32 randownub = 7 ;
+     LISTI masterquality = 8 ;
+     LISTR decompose = 9 ;
+}
+message RunelevelData {
+     int32 runeid = 1 ;
+     int32 strid = 2 ;
+     map<string, int64> intiattr = 3 ;
+     LISTR itmeneed = 4 ;
+}
+message RunerefiningcommonData {
+     string id = 1 ;
+     int32 val = 2 ;
+    repeated int32 vals = 3 [packed = true];
+     LISTR prizes = 4 ;
+     LISTA attr = 5 ;
+     string des1 = 6 ;
+     string des2 = 7 ;
+}
+message RunerefiningcostData {
+     int32 id = 1 ;
+     int32 needrunerefining = 2 ;
+     int32 locknum = 3 ;
+     int32 cost = 4 ;
+}
+message RunerefiningData {
+     int32 id = 1 ;
+     int32 level = 2 ;
+     map<string, int64> intiattr = 3 ;
+}
+message RunerefiningdrawData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 proptype = 3 ;
+     int32 typequality = 4 ;
+     string qualitydesc = 5 ;
+     int32 wt = 6 ;
+}
+message RunerefiningwarehouseData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 propquality = 3 ;
+     int32 propmin = 4 ;
+     int32 propmax = 5 ;
+     int32 wt = 6 ;
+}
+message SEC {
+     int64 Min = 1 ;
+     int64 Max = 2 ;
+}
+message SEC32 {
+     int32 Min = 1 ;
+     int32 Max = 2 ;
+}
+message SecondpoolData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string heroname = 4 ;
+     int32 wt = 5 ;
+     int32 prizetype = 6 ;
+     int32 itemid = 7 ;
+     int64 num = 8 ;
+     int32 drawlimit = 9 ;
+     bool notice = 10 ;
+}
+message ShengbinglistData {
+     int32 id = 1 ;
+     string name = 2 ;
+     LISTR itemid = 3 ;
+     int32 quality = 4 ;
+     int32 skilldrop = 5 ;
+     int32 modelid = 6 ;
+     string portrait = 7 ;
+     int32 atktype = 8 ;
+     int32 heroid = 9 ;
+}
+message ShengbinglvData {
+     int32 id = 1 ;
+     int32 quality = 2 ;
+     int32 lv = 3 ;
+     LISTR itemneed = 4 ;
+     map<string, int64> intiattr = 5 ;
+}
+message ShengbingstarData {
+     int32 id = 1 ;
+     int32 beautyid = 2 ;
+     int32 star = 3 ;
+     int32 starstage = 4 ;
+     int32 next = 5 ;
+     map<string, int32> starstagemap = 6 ;
+     int32 skillid = 7 ;
+     LISTR needitem = 8 ;
+     int32 needheroid = 9 ;
+     int32 heronum = 10 ;
+}
+message ShengbingxilianautoData {
+     int32 id = 1 ;
+     string enname = 2 ;
+     string cnname = 3 ;
+    repeated string str = 4 [packed = false];
+}
+message ShengbingxilianchanceData {
+     int32 proptype = 1 ;
+     string stats = 2 ;
+     map<string, int32> quality = 3 ;
+     int32 auto = 4 ;
+}
+message ShengbingxiliancomData {
+     string key = 1 ;
+     int32 int = 2 ;
+     string str = 3 ;
+    repeated int32 ints = 4 [packed = true];
+}
+message ShengbingxiliandrawData {
+     int32 id = 1 ;
+     map<int32, POS> attr = 2 ;
+}
+message ShengbingxilianlvData {
+     int32 id = 1 ;
+     int32 expmin = 2 ;
+     int32 expmax = 3 ;
+     map<string, int64> quality = 4 ;
+}
+message ShopautData {
+     int32 id = 1 ;
+     int32 shopid = 2 ;
+     LISTR item = 3 ;
+     LISTR price = 4 ;
+     LISTL shopitemid = 5 ;
+}
+message ShopData {
+     int32 id = 1 ;
+     int32 shoptype = 2 ;
+     string name = 3 ;
+     int32 freshfree = 4 ;
+     int32 freshmax = 5 ;
+     LISTR freshneed = 6 ;
+     int32 freshtype = 7 ;
+     int32 mod = 8 ;
+     bool isbuy = 9 ;
+     int32 currency = 10 ;
+}
+message ShopdjqcomData {
+     int32 shopdjqid = 1 ;
+     string name = 2 ;
+     string type = 3 ;
+}
+message ShopdjqData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 shopid = 3 ;
+     LISTR item = 4 ;
+     string proid = 5 ;
+     int32 payprice = 6 ;
+     int32 buynum = 7 ;
+     string icon = 8 ;
+     int32 freshtype = 9 ;
+     string discount = 10 ;
+}
+message ShopitemData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 shopid = 3 ;
+     int32 sort = 4 ;
+     int32 gid = 5 ;
+     int32 weight = 6 ;
+     int32 discount = 7 ;
+     LISTR item = 8 ;
+     LISTR show = 9 ;
+     LISTR price = 10 ;
+     int32 buymax = 11 ;
+     int32 buynum = 12 ;
+     int32 freshtype = 13 ;
+}
+message ShoppayData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 shopid = 3 ;
+     int32 gid = 4 ;
+     int32 weight = 5 ;
+     int32 discount = 6 ;
+     LISTR item = 7 ;
+     int32 giftsn = 8 ;
+     int64 mup = 9 ;
+     string proid = 10 ;
+     int32 payprice = 11 ;
+     int32 buynum = 12 ;
+     string icon = 13 ;
+}
+message ShowData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 type = 3 ;
+}
+message SignineightdaysData {
+     int32 id = 1 ;
+     int32 loginday = 2 ;
+     string gname = 3 ;
+     int32 gid = 4 ;
+     LISTR showprize = 5 ;
+     LISTR prize = 6 ;
+     int32 openday = 7 ;
+     int32 needlv = 8 ;
+}
+message SigninrewardData {
+     int32 id = 1 ;
+     int32 loginday = 2 ;
+     int32 gid = 3 ;
+     LISTR prize = 4 ;
+}
+message SignintotalrewardData {
+     int32 id = 1 ;
+     int32 need = 2 ;
+     int32 no = 3 ;
+     int32 gid = 4 ;
+     LISTR prize = 5 ;
+}
+message SkactData {
+     int32 id = 1 ;
+     string desc = 2 ;
+}
+message SkbuffclearData {
+     int32 id = 1 ;
+     string desc = 2 ;
+}
+message SkbuffData {
+     int32 id = 1 ;
+     string key = 2 ;
+     string showname = 3 ;
+     int32 color = 4 ;
+     int32 priority = 5 ;
+     bool changeattr = 6 ;
+     bool statuattr = 7 ;
+     bool iscontrol = 8 ;
+     bool isgain = 9 ;
+     bool isnagative = 10 ;
+     bool isragegain = 11 ;
+     bool isdispel = 12 ;
+     bool istrans = 13 ;
+     bool isreduction = 14 ;
+     int32 overlay = 15 ;
+     int32 overlayval = 16 ;
+     string effect = 17 ;
+     string intr = 18 ;
+     string icon = 19 ;
+     string hiteffect = 20 ;
+     bool buffnametime = 21 ;
+    repeated int32 effectdev = 22 [packed = true];
+     int32 bufftype = 23 ;
+}
+message SKEFF {
+    repeated int32 BuffArr = 1 [packed = true];
+    repeated AddArgs AddArgs = 2 [packed = false];
+     int32 Pvelimit = 3 ;
+     int32 Pro = 4 ;
+     int32 linkskill = 5 ;
+     int32 armax = 6 ;
+     int32 rrunlimit = 7 ;
+    repeated int32 effectids = 8 [packed = true];
+     string Strs = 9 ;
+     int32 herolimit = 10 ;
+}
+message SkillData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string intr = 3 ;
+     int32 sktype = 4 ;
+     int32 passivetype = 5 ;
+     string trigger = 6 ;
+    repeated int32 targs = 7 [packed = true];
+    repeated SKRC runcond = 8 [packed = false];
+    repeated int32 runlist = 9 [packed = true];
+    repeated WIG pwrunlist = 10 [packed = false];
+    repeated ATTR cattr = 11 [packed = false];
+     PsvArgs psvargs = 12 ;
+     string hiteffect = 13 ;
+     int32 bullet = 14 ;
+     int32 limitTime = 15 ;
+     int32 limitrolerunnum = 16 ;
+     int32 skillgroup = 17 ;
+}
+message SkilleffectData {
+     int32 id = 1 ;
+    repeated AddArgs runargs = 2 [packed = false];
+     int32 random = 3 ;
+     bool randomtype = 4 ;
+     int32 side = 5 ;
+     int32 target = 6 ;
+     int32 actID = 7 ;
+     SKEFF nargs = 8 ;
+}
+message SkillreleaseData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 showtype = 3 ;
+     string icon = 4 ;
+    repeated int32 runskill = 5 [packed = true];
+     string intr = 6 ;
+     int32 ms = 7 ;
+}
+message SkinlistData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 hid = 3 ;
+     string icon = 4 ;
+     string spine = 5 ;
+     string jinengspine = 6 ;
+     int32 quality = 7 ;
+    repeated ATTR buff = 8 [packed = false];
+    repeated ATTR buffadd = 9 [packed = false];
+}
+message SkinlvData {
+     int32 lv = 1 ;
+     LISTR need = 2 ;
+}
+message SKRC {
+     int32 K = 1 ;
+     int32 V = 2 ;
+}
+message SkselecttarData {
+     string id = 1 ;
+     string desc = 2 ;
+}
+message SktriggerData {
+     int32 id = 1 ;
+     int32 st = 2 ;
+     bool islock = 3 ;
+     string desc = 4 ;
+}
+message SoulofwarData {
+     int32 id = 1 ;
+     int32 lev = 2 ;
+     int32 masterlev = 3 ;
+     map<string, int64> attributegroup = 4 ;
+     string txt = 5 ;
+}
+message SoundData {
+     int32 soundid = 1 ;
+     string name = 2 ;
+     int32 background = 3 ;
+}
+message SpiritupgradesData {
+     int32 id = 1 ;
+     string spiritid = 2 ;
+     string spiritname = 3 ;
+     int32 spirittype = 4 ;
+     int32 typemin = 5 ;
+     LISTR upgradecons = 6 ;
+     int32 grademin = 7 ;
+     int32 grademax = 8 ;
+     int32 nowquality = 9 ;
+     int32 nowstar = 10 ;
+     int32 nextquality = 11 ;
+     int32 nextstar = 12 ;
+     string attribute = 13 ;
+     int32 value = 14 ;
+     LISTA attribute1 = 15 ;
+     LISTA extra = 16 ;
+     int32 combat = 17 ;
+     int32 skill = 18 ;
+     string spiriticon = 19 ;
+     string txtquality = 20 ;
+}
+message STAR {
+     int32 Side = 1 ;
+     int32 Selector = 2 ;
+     int32 ActID = 3 ;
+}
+message StarchallengeData {
+     int32 id = 1 ;
+     int32 groupid = 2 ;
+     int32 conditiontype = 3 ;
+     int32 ruletype = 4 ;
+     string desc = 5 ;
+}
+message StarcharData {
+     int32 chartid = 1 ;
+     int32 starcoin = 2 ;
+}
+message StarpositionData {
+     int32 id = 1 ;
+     int32 chartid = 2 ;
+     int32 starpos = 3 ;
+     int32 frontid = 4 ;
+     int32 type = 5 ;
+     LISTR itmeneed = 6 ;
+     map<string, int64> intiattr = 7 ;
+}
+message StrategyData {
+     string id = 1 ;
+     string name = 2 ;
+     string strategyfeature = 3 ;
+     string strategydesc = 4 ;
+     LISTR rewardgroup = 5 ;
+}
+message StrategyguideData {
+     string id = 1 ;
+     int32 strategyid = 2 ;
+     int32 heroid = 3 ;
+     bool core = 4 ;
+}
+message SubpoolData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string heroname = 4 ;
+     int32 wt = 5 ;
+     int32 prizetype = 6 ;
+     int32 itemid = 7 ;
+     int64 num = 8 ;
+     int32 luck = 9 ;
+     bool topprize = 10 ;
+     bool resetluck = 11 ;
+     bool notice = 12 ;
+     int32 daylimit = 13 ;
+     int32 timeslimit = 14 ;
+}
+message Sy10mdtqxqData {
+     int32 id = 1 ;
+     string name = 2 ;
+     LISTR itmeneed = 3 ;
+     LISTR djqprize = 4 ;
+     LISTR dayprize = 5 ;
+     string Unlock = 6 ;
+     int32 prizemax = 7 ;
+}
+message Sy11zslbData {
+     string id = 1 ;
+     string name = 2 ;
+     LISTR prize = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     string zhenshijiage = 6 ;
+     int32 buynmum = 7 ;
+}
+message Sy1privilegegiftData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     LISTR diamprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     LISTR prize = 9 ;
+     string cornermark = 10 ;
+     string icon = 11 ;
+    repeated KV opencond = 12 [packed = false];
+     string privilegeid = 13 ;
+     int32 time = 14 ;
+     string explain = 15 ;
+}
+message Sy1privilegegiftpowersData {
+     string id = 1 ;
+     string type = 2 ;
+     int32 value = 3 ;
+     string explain = 4 ;
+}
+message Sy1privilegegiftpowersrebateData {
+     string id = 1 ;
+     string type = 2 ;
+     int32 value = 3 ;
+     int32 value2 = 4 ;
+     string explain = 5 ;
+}
+message Sy1privilegegiftrebateData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     int32 giftgroup = 4 ;
+     int32 giftordid = 5 ;
+     string proid = 6 ;
+     int32 rmbprice = 7 ;
+     LISTR diamprice = 8 ;
+     int32 buynum = 9 ;
+     int32 freshtype = 10 ;
+     LISTR prize = 11 ;
+     string cornermark = 12 ;
+     string icon = 13 ;
+    repeated KV opencond = 14 [packed = false];
+     string privilegeid = 15 ;
+     int32 time = 16 ;
+     string explain = 17 ;
+}
+message Sy2monthlypassData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 time = 3 ;
+     int32 payaccumulative = 4 ;
+     LISTR prize = 5 ;
+     LISTR lideprize = 6 ;
+     string proid = 7 ;
+     int32 rmbprice = 8 ;
+}
+message Sy2vipbateData {
+     string id = 1 ;
+     int32 related = 2 ;
+     string type = 3 ;
+     int32 value = 4 ;
+     int32 value2 = 5 ;
+     string explain = 6 ;
+}
+message Sy3monthgiftData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     string proid = 4 ;
+     int32 rmbprice = 5 ;
+     int32 buynum = 6 ;
+     int32 freshtype = 7 ;
+     LISTR prize = 8 ;
+    repeated KV opencond = 9 [packed = false];
+}
+message Sy4dayfirstpayData {
+     int32 id = 1 ;
+     int32 need = 2 ;
+     int32 gid = 3 ;
+     int32 openday = 4 ;
+     LISTR prize = 5 ;
+}
+message Sy4firstpayData {
+     string id = 1 ;
+     string name = 2 ;
+     string proid = 3 ;
+     int32 price = 4 ;
+     int32 needlibao = 5 ;
+     int32 needlv = 6 ;
+     LISTR prize = 7 ;
+}
+message Sy4leitianData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 paynum = 3 ;
+     int32 day = 4 ;
+     LISTR prizep = 5 ;
+}
+message Sy4lianxuData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 gear = 3 ;
+     int32 paynum = 4 ;
+     int32 day = 5 ;
+     LISTR prizep = 6 ;
+}
+message Sy4pobingData {
+     string id = 1 ;
+     string name = 2 ;
+     string proid = 3 ;
+     int32 price = 4 ;
+     int32 needlv = 5 ;
+     LISTR prize = 6 ;
+}
+message Sy6zhutilibaogropData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 openday = 3 ;
+     string icon = 4 ;
+     string slogan = 5 ;
+     string showicon = 6 ;
+     string bg = 7 ;
+     string spine = 8 ;
+}
+message Sy6zhutilibaoproData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 quality = 3 ;
+     int32 gid = 4 ;
+     string proid = 5 ;
+     int32 rmbprice = 6 ;
+     int32 buynum = 7 ;
+     int32 freshtype = 8 ;
+     string Unlock = 9 ;
+     LISTR prize = 10 ;
+     int32 openday = 11 ;
+     string icon = 12 ;
+}
+message Sy8giftData {
+     string id = 1 ;
+     int32 gid = 2 ;
+     string name = 3 ;
+     string libaoname = 4 ;
+     string des = 5 ;
+     string title2 = 6 ;
+     string portrait = 7 ;
+     string proid = 8 ;
+     LISTR prize = 9 ;
+     int32 price = 10 ;
+     int64 buytime = 11 ;
+     int32 buynum = 12 ;
+     string actcondtype = 13 ;
+     int32 actcondlogic = 14 ;
+    repeated int32 actcondpara = 15 [packed = true];
+    repeated string preconditiontype = 16 [packed = false];
+     LISTR preconditionnum = 17 ;
+    repeated int32 preconditiologic = 18 [packed = true];
+     string pushtype = 19 ;
+     int32 pushtime = 20 ;
+}
+message Sy9mdtqData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 rmbprice = 3 ;
+     LISTR djqprize = 4 ;
+     LISTR dayprize = 5 ;
+     int32 prizemax = 6 ;
+}
+message TaskactiveData {
+     int32 id = 1 ;
+     int32 need = 2 ;
+     int32 type = 3 ;
+     LISTR reward = 4 ;
+}
+message TaskData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 order = 3 ;
+     int32 mod = 4 ;
+     int32 tab = 5 ;
+     int32 trigger = 6 ;
+     bool inittype = 7 ;
+    repeated int32 cond = 8 [packed = true];
+     int32 value = 9 ;
+     string desc = 10 ;
+     int32 active = 11 ;
+     LISTR reword = 12 ;
+     bool stat = 13 ;
+     int32 jump = 14 ;
+     string desctype = 15 ;
+}
+message TasktriggerData {
+     int32 id = 1 ;
+     string desc = 2 ;
+}
+message TianmingcomData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 value = 3 ;
+     LISTR prizes = 4 ;
+}
+message TianminglibaoData {
+     string id = 1 ;
+     int32 buycondtype = 2 ;
+     int32 buycond = 3 ;
+     bool ispay = 4 ;
+     string proid = 5 ;
+     LISTR diamprice = 6 ;
+     int32 price = 7 ;
+     string name = 8 ;
+     LISTR prize = 9 ;
+}
+message TianminglistData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string pic = 3 ;
+     string icon = 4 ;
+     int32 model = 5 ;
+     LISTR synthesis = 6 ;
+     int32 grade = 7 ;
+     int32 stargid = 8 ;
+     map<string, int64> attribute = 9 ;
+     map<string, int64> upattribute = 10 ;
+}
+message TianminglvData {
+     int32 level = 1 ;
+     LISTR deplete = 2 ;
+}
+message TianmingshuData {
+     int32 id = 1 ;
+     int32 star = 2 ;
+    repeated ATTR starstagemap = 3 [packed = false];
+    repeated ATTR AwakeningStats = 4 [packed = false];
+     LISTR uolvneed = 5 ;
+     LISTR Awakeningneed = 6 ;
+}
+message TianmingskillData {
+     int32 id = 1 ;
+     int32 tianmingid = 2 ;
+     int32 star = 3 ;
+     int32 skillid1 = 4 ;
+     int32 skillid2 = 5 ;
+     int32 skillid3 = 6 ;
+}
+message TianmingstarData {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 star = 3 ;
+     int32 need = 4 ;
+}
+message TianmingtujianData {
+     int32 id = 1 ;
+     int32 tianmingid = 2 ;
+     string name = 3 ;
+    repeated ATTR buff = 4 [packed = false];
+}
+message TimebattlebuffData {
+     int32 id = 1 ;
+     string icon = 2 ;
+     int32 buffqua = 3 ;
+     string desc = 4 ;
+     string typedesc = 5 ;
+     int32 skillid = 6 ;
+}
+message TimeshopData {
+     int32 id = 1 ;
+     int32 idgroup = 2 ;
+     int32 sort = 3 ;
+     string name = 4 ;
+     string desc = 5 ;
+     LISTR num = 6 ;
+     int32 weight = 7 ;
+     LISTR price = 8 ;
+     string discount = 9 ;
+}
+message TitleData {
+     int32 id = 1 ;
+     string titledesc = 2 ;
+     string color = 3 ;
+     LISTL taskgroup = 4 ;
+     map<string, int64> pbattr = 5 ;
+}
+message TopuiData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 tabgroub = 3 ;
+     int32 tab = 4 ;
+     string instructions = 5 ;
+     int32 coins1 = 6 ;
+     int32 coins2 = 7 ;
+     int32 coins3 = 8 ;
+     int32 coins4 = 9 ;
+     int32 show_plus1 = 10 ;
+     int32 show_plus2 = 11 ;
+     int32 show_plus3 = 12 ;
+     int32 show_plus4 = 13 ;
+}
+message TotalcumulativeData {
+     string id = 1 ;
+    repeated string ver = 2 [packed = false];
+     int64 cumulative = 3 ;
+     int32 accumulatedtimes = 4 ;
+     LISTR prize = 5 ;
+}
+message TouringcommonData {
+     string id = 1 ;
+     int32 val = 2 ;
+     LISTR prizes = 3 ;
+    repeated int32 vals = 4 [packed = true];
+}
+message TouringrewardData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 type = 3 ;
+     int32 color = 4 ;
+     int32 time = 5 ;
+     map<int32, int32> campneed = 6 ;
+     int32 needtostar = 7 ;
+     int32 wt = 8 ;
+     LISTR prizes = 9 ;
+}
+message TownData {
+     int32 townid = 1 ;
+     int32 id = 2 ;
+     int32 towntype = 3 ;
+     string towntext = 4 ;
+     int32 levelnext = 5 ;
+     int64 strrecommend = 6 ;
+     int32 nextlevel = 7 ;
+     int32 alevel = 8 ;
+     int32 defgroup = 9 ;
+     LISTR townprizes = 10 ;
+}
+message TownprizesData {
+     int32 id = 1 ;
+     int32 prizestype = 2 ;
+     int32 cond = 3 ;
+     string desc = 4 ;
+     LISTR prizes = 5 ;
+}
+message TransData {
+     int32 id = 1 ;
+     string tab = 2 ;
+     string sheet = 3 ;
+     string fd = 4 ;
+     string idx = 5 ;
+     string context = 6 ;
+}
+message TrialData {
+     int32 id = 1 ;
+     int32 trialtype = 2 ;
+     int32 trialindex = 3 ;
+     int64 strrecommend = 4 ;
+     int32 nextlevel = 5 ;
+     int32 alevel = 6 ;
+     int32 groupid = 7 ;
+     string trialname = 8 ;
+     int32 color = 9 ;
+     LISTR firstprizes = 10 ;
+     LISTR trialprizes = 11 ;
+     LISTI firstdrop = 12 ;
+     LISTI drop = 13 ;
+     LISTR firstshowprizes = 14 ;
+     LISTR showprizes = 15 ;
+     int32 trialnum = 16 ;
+}
+message TrialnubData {
+     int32 id = 1 ;
+     int32 mopuptype = 2 ;
+     int32 mopup = 3 ;
+    repeated RC vals = 4 [packed = false];
+}
+message TrialprizeData {
+     int32 id = 1 ;
+     int32 trialtype = 2 ;
+     int32 trialindex = 3 ;
+     LISTR trialprizes = 4 ;
+}
+message Tsheet1Data {
+     int32 id = 1 ;
+     int32 gid = 2 ;
+     int32 order = 3 ;
+     int32 mod = 4 ;
+     int32 tab = 5 ;
+     int32 trigger = 6 ;
+     LISTI cond = 7 ;
+     int32 value = 8 ;
+     string desc = 9 ;
+     int32 active = 10 ;
+     LISTR reword = 11 ;
+}
+message TurntableData {
+     int32 id = 1 ;
+     int32 drawid = 2 ;
+     int32 subpoolid = 3 ;
+     string key = 4 ;
+     int32 position = 5 ;
+}
+message VipdailyexpData {
+     int32 id = 1 ;
+     int32 day = 2 ;
+     LISTR prizes = 3 ;
+}
+message VipData {
+     int32 lv = 1 ;
+     int32 updemand = 2 ;
+     LISTR price = 3 ;
+     LISTR prizes = 4 ;
+     map<string, int32> tq = 5 ;
+     string icon = 6 ;
+     string desc = 7 ;
+}
+message VipdesData {
+     int32 id = 1 ;
+     int32 privilegeid = 2 ;
+     int32 type = 3 ;
+     string des = 4 ;
+}
+message WelfarelotteryData {
+     int32 id = 1 ;
+     int32 levelid = 2 ;
+     int32 gezidraw1 = 3 ;
+     int32 gezidraw2 = 4 ;
+     int32 gezidraw3 = 5 ;
+}
+message WIG {
+     int32 K = 1 ;
+     int32 P = 2 ;
+}
+message WisecounselData {
+     string id = 1 ;
+     string name = 2 ;
+     int32 type = 3 ;
+     string icon = 4 ;
+     int32 quality = 5 ;
+     int32 maxstar = 6 ;
+     int32 addlevel = 7 ;
+     int32 usenum = 8 ;
+     int32 cling = 9 ;
+     string spine = 10 ;
+}
+message WisecounsellevelData {
+     int32 id = 1 ;
+     int32 level = 2 ;
+     map<string, int64> attr = 3 ;
+}
+message WisecounselopenData {
+     string id = 1 ;
+     int32 star = 2 ;
+     string desc = 3 ;
+     int32 type = 4 ;
+}
+message WisecounselstarData {
+     int32 id = 1 ;
+     string wisecounselid = 2 ;
+     int32 star = 3 ;
+     int32 skillid = 4 ;
+     int64 selfneed = 5 ;
+     LISTR dfneed = 6 ;
+     int32 usenum = 7 ;
+     int32 bw = 8 ;
+}
+message WjszcomData {
+     int32 id = 1 ;
+     string name = 2 ;
+     string pic = 3 ;
+     string icon = 4 ;
+     string spine = 5 ;
+     string atkspine = 6 ;
+     string skillspine = 7 ;
+     int32 hitid = 8 ;
+     int32 quality = 9 ;
+     int32 piece = 10 ;
+     LISTR synthesis = 11 ;
+     int32 soundid = 12 ;
+     int32 atksoundid = 13 ;
+     int32 skillsoundid = 14 ;
+     int32 hitsoundid = 15 ;
+     int32 deadid = 16 ;
+     int32 attackdrop = 17 ;
+     int32 energydrop = 18 ;
+     LISTR pbprizes = 19 ;
+}
+message WjszlvData {
+     int32 id = 1 ;
+     int32 level = 2 ;
+     int32 grade = 3 ;
+     LISTR deplete = 4 ;
+     int32 nextlevel = 5 ;
+     map<string, int64> attribute = 6 ;
+}
+message WjszstarData {
+     int32 id = 1 ;
+     int32 fashionid = 2 ;
+     string name = 3 ;
+     int32 grade = 4 ;
+     int32 star = 5 ;
+     LISTL talent = 6 ;
+     int32 nextstar = 7 ;
+     int32 maxstar = 8 ;
+     LISTR deplete = 9 ;
+}
+message WjsztalentData {
+     int32 id = 1 ;
+     string text = 2 ;
+     int32 skill = 3 ;
+     int32 bonus = 4 ;
+     LISTA attribute = 5 ;
+}
+message WorldlevelcoefficientData {
+     int32 id = 1 ;
+     int32 minrank = 2 ;
+     int32 maxrank = 3 ;
+     int32 coefficient = 4 ;
+}
+message WorldlevelprizeData {
+     int32 id = 1 ;
+     int32 difference = 2 ;
+     int32 buynum = 3 ;
+}
+message WzzzcomData {
+     int32 id = 1 ;
+    repeated int32 vals = 2 [packed = true];
+    repeated RC prizes = 3 [packed = false];
+}
+message WzzzdayprizeData {
+     int32 id = 1 ;
+     int32 awardcond = 2 ;
+     LISTR prizes = 3 ;
+}
+message WzzzduanbweiData {
+     int32 id = 1 ;
+     string maxrank = 2 ;
+     string minrank = 3 ;
+     int32 maxselect = 4 ;
+     int32 minselect = 5 ;
+     int32 robort = 6 ;
+}
+message WzzzrankData {
+     int32 id = 1 ;
+     int32 maxrank = 2 ;
+     int32 minrank = 3 ;
+     int32 tier = 4 ;
+     int32 ranktype = 5 ;
+     LISTR prizes = 6 ;
+}
+message Xieyi1Data {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string instruction = 3 ;
+}
+message Xieyi2Data {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string instruction = 3 ;
+}
+message Xieyi3Data {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string instruction = 3 ;
+}
+message Xieyi4Data {
+     int32 id = 1 ;
+     int32 type = 2 ;
+     string instruction = 3 ;
+}
+message YinghuncomData {
+     string id = 1 ;
+     string valse = 2 ;
+     int32 val = 3 ;
+}
+message YinghunlevelData {
+     int32 id = 1 ;
+     int32 lv = 2 ;
+     LISTR itemcost = 3 ;
+     map<string, int64> intiattr = 4 ;
+}
+message YinghunlistData {
+     int32 id = 1 ;
+     string name = 2 ;
+     LISTR activecost = 3 ;
+     int32 skillgroup = 4 ;
+}
+message YinghunskillData {
+     int32 id = 1 ;
+     int32 skillgroup = 2 ;
+     int32 starlv = 3 ;
+     LISTA yhattr = 4 ;
+    repeated int32 yhskillid = 5 [packed = true];
+     string desc = 6 ;
+}
+message YinghunstarData {
+     int32 id = 1 ;
+     int32 yhstar = 2 ;
+     int32 yhstage = 3 ;
+     bool isbreak = 4 ;
+     LISTR itemcost = 5 ;
+     int32 herocnt = 6 ;
+     map<string, int64> intiattr = 7 ;
+}
+message YuanshikaicaibaoxiangData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 exp = 3 ;
+     string icon = 4 ;
+     int32 pool = 5 ;
+}
+message YuanshikaicaicomData {
+     int32 id = 1 ;
+     string key = 2 ;
+     int32 intval = 3 ;
+}
+message YuanshikaicaiduihuanData {
+     int32 id = 1 ;
+     int32 sort = 2 ;
+     int32 artifactid = 3 ;
+     int32 num = 4 ;
+     LISTR consumption = 5 ;
+     int32 buynum = 6 ;
+     int32 freshtype = 7 ;
+}
+message YuanshikaicaishijianData {
+     int32 id = 1 ;
+     string name = 2 ;
+     int32 hp = 3 ;
+     LISTR prize = 4 ;
+     string icon = 5 ;
+     int32 pool = 6 ;
+     int32 num = 7 ;
+    repeated int32 hangshu = 8 [packed = true];
+}
+message ZhenfacomData {
+     string key = 1 ;
+     int32 int = 2 ;
+     string str = 3 ;
+    repeated int32 ints = 4 [packed = true];
+}
+message ZhenfagiftData {
+     string id = 1 ;
+     int32 buycondtype = 2 ;
+     int32 buycond = 3 ;
+     bool ispay = 4 ;
+     string proid = 5 ;
+     LISTR diamprice = 6 ;
+     int32 price = 7 ;
+     string name = 8 ;
+     LISTR prize = 9 ;
+}
+message ZhenfaguideData {
+     int32 guideid = 1 ;
+     int32 zhenfaid = 2 ;
+     int32 star = 3 ;
+     map<string, int64> pbattr = 4 ;
+}
+message ZhenfalistData {
+     int32 id = 1 ;
+     string name = 2 ;
+     LISTR itemid = 3 ;
+     int32 quality = 4 ;
+    repeated int32 zhenwi = 5 [packed = true];
+     string portrait = 6 ;
+}
+message ZhenfalvData {
+     int32 id = 1 ;
+     int32 quality = 2 ;
+     int32 lv = 3 ;
+     LISTR itemneed = 4 ;
+     map<string, int64> intiattr = 5 ;
+     int32 kong = 6 ;
+}
+message ZhenfastarData {
+     int32 id = 1 ;
+     int32 zhenfaid = 2 ;
+     int32 star = 3 ;
+     int32 starstage = 4 ;
+     int32 next = 5 ;
+     map<string, int32> starstagemap = 6 ;
+     LISTA zhenweiattr = 7 ;
+     int32 skillid = 8 ;
+     LISTR needitem = 9 ;
+}
+
+message Accountlevel {
+    repeated AccountlevelData data_list = 1 [packed = false];
+}
+message Appearconfig {
+    repeated AppearconfigData data_list = 1 [packed = false];
+}
+message Artifactbasic {
+    repeated ArtifactbasicData data_list = 1 [packed = false];
+}
+message Artifactcomponent {
+    repeated ArtifactcomponentData data_list = 1 [packed = false];
+}
+message Artifactupgrade {
+    repeated ArtifactupgradeData data_list = 1 [packed = false];
+}
+message Artifactstars {
+    repeated ArtifactstarsData data_list = 1 [packed = false];
+}
+message Artifacttalent {
+    repeated ArtifacttalentData data_list = 1 [packed = false];
+}
+message Artifactarousal {
+    repeated ArtifactarousalData data_list = 1 [packed = false];
+}
+message Artifactillustrated {
+    repeated ArtifactillustratedData data_list = 1 [packed = false];
+}
+message Artifactshop {
+    repeated ArtifactshopData data_list = 1 [packed = false];
+}
+message Artifactarousalskill {
+    repeated ArtifactarousalskillData data_list = 1 [packed = false];
+}
+message Activityitem {
+    repeated ActivityitemData data_list = 1 [packed = false];
+}
+message Activitydescription {
+    repeated ActivitydescriptionData data_list = 1 [packed = false];
+}
+message Activitymap {
+    repeated ActivitymapData data_list = 1 [packed = false];
+}
+message Activityshop {
+    repeated ActivityshopData data_list = 1 [packed = false];
+}
+message Activitylottery {
+    repeated ActivitylotteryData data_list = 1 [packed = false];
+}
+message Activitylibao {
+    repeated ActivitylibaoData data_list = 1 [packed = false];
+}
+message Activityzixuan {
+    repeated ActivityzixuanData data_list = 1 [packed = false];
+}
+message Battlefail {
+    repeated BattlefailData data_list = 1 [packed = false];
+}
+message Battlepasscom {
+    repeated BattlepasscomData data_list = 1 [packed = false];
+}
+message Battlepass {
+    repeated BattlepassData data_list = 1 [packed = false];
+}
+message Battlepassargs {
+    repeated BattlepassargsData data_list = 1 [packed = false];
+}
+message Beauty {
+    repeated BeautyData data_list = 1 [packed = false];
+}
+message Beautypos {
+    repeated BeautyposData data_list = 1 [packed = false];
+}
+message Beautylv {
+    repeated BeautylvData data_list = 1 [packed = false];
+}
+message Beautystar {
+    repeated BeautystarData data_list = 1 [packed = false];
+}
+message Beautyskill {
+    repeated BeautyskillData data_list = 1 [packed = false];
+}
+message Beautyguide {
+    repeated BeautyguideData data_list = 1 [packed = false];
+}
+message Beautyaction {
+    repeated BeautyactionData data_list = 1 [packed = false];
+}
+message Beautygift {
+    repeated BeautygiftData data_list = 1 [packed = false];
+}
+message Beautycom {
+    repeated BeautycomData data_list = 1 [packed = false];
+}
+message Blackwords {
+    repeated BlackwordsData data_list = 1 [packed = false];
+}
+message Burningchibi {
+    repeated BurningchibiData data_list = 1 [packed = false];
+}
+message Chibibuff {
+    repeated ChibibuffData data_list = 1 [packed = false];
+}
+message Chibibuffdraw {
+    repeated ChibibuffdrawData data_list = 1 [packed = false];
+}
+message Chibishop {
+    repeated ChibishopData data_list = 1 [packed = false];
+}
+message Chibinpc {
+    repeated ChibinpcData data_list = 1 [packed = false];
+}
+message Chibisaodang {
+    repeated ChibisaodangData data_list = 1 [packed = false];
+}
+message Chibicom {
+    repeated ChibicomData data_list = 1 [packed = false];
+}
+message Cbsuppress {
+    repeated CbsuppressData data_list = 1 [packed = false];
+}
+message Chatcom {
+    repeated ChatcomData data_list = 1 [packed = false];
+}
+message Marquee {
+    repeated MarqueeData data_list = 1 [packed = false];
+}
+message Guildtips {
+    repeated GuildtipsData data_list = 1 [packed = false];
+}
+message Common {
+    repeated CommonData data_list = 1 [packed = false];
+}
+message Copy {
+    repeated CopyData data_list = 1 [packed = false];
+}
+message Crossarenacom {
+    repeated CrossarenacomData data_list = 1 [packed = false];
+}
+message Crossarenarankstage {
+    repeated CrossarenarankstageData data_list = 1 [packed = false];
+}
+message Rankprize {
+    repeated RankprizeData data_list = 1 [packed = false];
+}
+message Daytask {
+    repeated DaytaskData data_list = 1 [packed = false];
+}
+message Cjtask {
+    repeated CjtaskData data_list = 1 [packed = false];
+}
+message Crossarenanpc {
+    repeated CrossarenanpcData data_list = 1 [packed = false];
+}
+message Crossgcomm {
+    repeated CrossgcommData data_list = 1 [packed = false];
+}
+message Crossgroup {
+    repeated CrossgroupData data_list = 1 [packed = false];
+}
+message Draw {
+    repeated DrawData data_list = 1 [packed = false];
+}
+message Pool {
+    repeated PoolData data_list = 1 [packed = false];
+}
+message Subpool {
+    repeated SubpoolData data_list = 1 [packed = false];
+}
+message Optional {
+    repeated OptionalData data_list = 1 [packed = false];
+}
+message Turntable {
+    repeated TurntableData data_list = 1 [packed = false];
+}
+message Show {
+    repeated ShowData data_list = 1 [packed = false];
+}
+message Guidedraw {
+    repeated GuidedrawData data_list = 1 [packed = false];
+}
+message Secondpool {
+    repeated SecondpoolData data_list = 1 [packed = false];
+}
+message Dressupall {
+    repeated DressupallData data_list = 1 [packed = false];
+}
+message Drop {
+    repeated DropData data_list = 1 [packed = false];
+}
+message Duihuanma {
+    repeated DuihuanmaData data_list = 1 [packed = false];
+}
+message Exchange {
+    repeated ExchangeData data_list = 1 [packed = false];
+}
+message Factionwinsreward {
+    repeated FactionwinsrewardData data_list = 1 [packed = false];
+}
+message Factionwinsvalue {
+    repeated FactionwinsvalueData data_list = 1 [packed = false];
+}
+message Fateconfig {
+    repeated FateconfigData data_list = 1 [packed = false];
+}
+message Skillrelease {
+    repeated SkillreleaseData data_list = 1 [packed = false];
+}
+message Skill {
+    repeated SkillData data_list = 1 [packed = false];
+}
+message Skilleffect {
+    repeated SkilleffectData data_list = 1 [packed = false];
+}
+message Buffeff {
+    repeated BuffeffData data_list = 1 [packed = false];
+}
+message Skbuff {
+    repeated SkbuffData data_list = 1 [packed = false];
+}
+message Skbuffclear {
+    repeated SkbuffclearData data_list = 1 [packed = false];
+}
+message Skact {
+    repeated SkactData data_list = 1 [packed = false];
+}
+message Skselecttar {
+    repeated SkselecttarData data_list = 1 [packed = false];
+}
+message Bullet {
+    repeated BulletData data_list = 1 [packed = false];
+}
+message Sktrigger {
+    repeated SktriggerData data_list = 1 [packed = false];
+}
+message Heroaction {
+    repeated HeroactionData data_list = 1 [packed = false];
+}
+message Decisiveround {
+    repeated DecisiveroundData data_list = 1 [packed = false];
+}
+message Functioninfo {
+    repeated FunctioninfoData data_list = 1 [packed = false];
+}
+message Opencond {
+    repeated OpencondData data_list = 1 [packed = false];
+}
+message Asyncbtn {
+    repeated AsyncbtnData data_list = 1 [packed = false];
+}
+message Playbtn {
+    repeated PlaybtnData data_list = 1 [packed = false];
+}
+message Gdzzcom {
+    repeated GdzzcomData data_list = 1 [packed = false];
+}
+message Gdzzboss {
+    repeated GdzzbossData data_list = 1 [packed = false];
+}
+message Gdzzjifen {
+    repeated GdzzjifenData data_list = 1 [packed = false];
+}
+message Gdzzrank {
+    repeated GdzzrankData data_list = 1 [packed = false];
+}
+message Gdzzlibao {
+    repeated GdzzlibaoData data_list = 1 [packed = false];
+}
+message Getgold {
+    repeated GetgoldData data_list = 1 [packed = false];
+}
+message Godroad {
+    repeated GodroadData data_list = 1 [packed = false];
+}
+message Guide {
+    repeated GuideData data_list = 1 [packed = false];
+}
+message Guidebattle {
+    repeated GuidebattleData data_list = 1 [packed = false];
+}
+message Guidetalk {
+    repeated GuidetalkData data_list = 1 [packed = false];
+}
+message Martialbossgroup {
+    repeated MartialbossgroupData data_list = 1 [packed = false];
+}
+message Martialreward {
+    repeated MartialrewardData data_list = 1 [packed = false];
+}
+message Gwrankreward {
+    repeated GwrankrewardData data_list = 1 [packed = false];
+}
+message Gwstar {
+    repeated GwstarData data_list = 1 [packed = false];
+}
+message Gwrobot {
+    repeated GwrobotData data_list = 1 [packed = false];
+}
+message Gwrcom {
+    repeated GwrcomData data_list = 1 [packed = false];
+}
+message Guild {
+    repeated GuildData data_list = 1 [packed = false];
+}
+message Guildsacrifice {
+    repeated GuildsacrificeData data_list = 1 [packed = false];
+}
+message Guildbox {
+    repeated GuildboxData data_list = 1 [packed = false];
+}
+message Guiltask {
+    repeated GuiltaskData data_list = 1 [packed = false];
+}
+message Guildflag {
+    repeated GuildflagData data_list = 1 [packed = false];
+}
+message Guildtrial {
+    repeated GuildtrialData data_list = 1 [packed = false];
+}
+message Guildtreasure {
+    repeated GuildtreasureData data_list = 1 [packed = false];
+}
+message Guildtreasureprop {
+    repeated GuildtreasurepropData data_list = 1 [packed = false];
+}
+message Guildtreasurelevel {
+    repeated GuildtreasurelevelData data_list = 1 [packed = false];
+}
+message Guildcommon {
+    repeated GuildcommonData data_list = 1 [packed = false];
+}
+message Guildmaanagement {
+    repeated GuildmaanagementData data_list = 1 [packed = false];
+}
+message Guildjour {
+    repeated GuildjourData data_list = 1 [packed = false];
+}
+message Hangup {
+    repeated HangupData data_list = 1 [packed = false];
+}
+message Huworker {
+    repeated HuworkerData data_list = 1 [packed = false];
+}
+message Huqgbuy {
+    repeated HuqgbuyData data_list = 1 [packed = false];
+}
+message Hangupcommon {
+    repeated HangupcommonData data_list = 1 [packed = false];
+}
+message Touringreward {
+    repeated TouringrewardData data_list = 1 [packed = false];
+}
+message Touringcommon {
+    repeated TouringcommonData data_list = 1 [packed = false];
+}
+message Hdshow {
+    repeated HdshowData data_list = 1 [packed = false];
+}
+message Hd1001zkdj {
+    repeated Hd1001zkdjData data_list = 1 [packed = false];
+}
+message Hd11task {
+    repeated Hd11taskData data_list = 1 [packed = false];
+}
+message Hd11prize {
+    repeated Hd11prizeData data_list = 1 [packed = false];
+}
+message Hd12upzhanhun {
+    repeated Hd12upzhanhunData data_list = 1 [packed = false];
+}
+message Hd12zixuankachi {
+    repeated Hd12zixuankachiData data_list = 1 [packed = false];
+}
+message Hd12libao {
+    repeated Hd12libaoData data_list = 1 [packed = false];
+}
+message Hd12choujiang {
+    repeated Hd12choujiangData data_list = 1 [packed = false];
+}
+message Hd12com {
+    repeated Hd12comData data_list = 1 [packed = false];
+}
+message Hd13sign {
+    repeated Hd13signData data_list = 1 [packed = false];
+}
+message Hd13zhanlin {
+    repeated Hd13zhanlinData data_list = 1 [packed = false];
+}
+message Hd13libao {
+    repeated Hd13libaoData data_list = 1 [packed = false];
+}
+message Hd13choujiang {
+    repeated Hd13choujiangData data_list = 1 [packed = false];
+}
+message Hd13com {
+    repeated Hd13comData data_list = 1 [packed = false];
+}
+message Hd14rank {
+    repeated Hd14rankData data_list = 1 [packed = false];
+}
+message Hd15zhanlin {
+    repeated Hd15zhanlinData data_list = 1 [packed = false];
+}
+message Hd15libao {
+    repeated Hd15libaoData data_list = 1 [packed = false];
+}
+message Hd15choujiang {
+    repeated Hd15choujiangData data_list = 1 [packed = false];
+}
+message Hd15com {
+    repeated Hd15comData data_list = 1 [packed = false];
+}
+message Hd16com {
+    repeated Hd16comData data_list = 1 [packed = false];
+}
+message Hd16rand {
+    repeated Hd16randData data_list = 1 [packed = false];
+}
+message Hd16target {
+    repeated Hd16targetData data_list = 1 [packed = false];
+}
+message Hd17sign {
+    repeated Hd17signData data_list = 1 [packed = false];
+}
+message Hd18com {
+    repeated Hd18comData data_list = 1 [packed = false];
+}
+message Hd18choujiang {
+    repeated Hd18choujiangData data_list = 1 [packed = false];
+}
+message Hd18cengshu {
+    repeated Hd18cengshuData data_list = 1 [packed = false];
+}
+message Hd18zixuanzu {
+    repeated Hd18zixuanzuData data_list = 1 [packed = false];
+}
+message Hd18libao {
+    repeated Hd18libaoData data_list = 1 [packed = false];
+}
+message Hd18rank {
+    repeated Hd18rankData data_list = 1 [packed = false];
+}
+message Hd19xyszreword {
+    repeated Hd19xyszrewordData data_list = 1 [packed = false];
+}
+message Hd19xyszcom {
+    repeated Hd19xyszcomData data_list = 1 [packed = false];
+}
+message Hd1seventrialcom {
+    repeated Hd1seventrialcomData data_list = 1 [packed = false];
+}
+message Hd1seventrialtask {
+    repeated Hd1seventrialtaskData data_list = 1 [packed = false];
+}
+message Hd1seventrialpack {
+    repeated Hd1seventrialpackData data_list = 1 [packed = false];
+}
+message Hd1seventrialpoints {
+    repeated Hd1seventrialpointsData data_list = 1 [packed = false];
+}
+message Hd20sjbscom {
+    repeated Hd20sjbscomData data_list = 1 [packed = false];
+}
+message Hd20sjbsboss {
+    repeated Hd20sjbsbossData data_list = 1 [packed = false];
+}
+message Hd20sjbsrank {
+    repeated Hd20sjbsrankData data_list = 1 [packed = false];
+}
+message Hd21tyzlcom {
+    repeated Hd21tyzlcomData data_list = 1 [packed = false];
+}
+message Hd21tyzlbattlepass {
+    repeated Hd21tyzlbattlepassData data_list = 1 [packed = false];
+}
+message Hd22com {
+    repeated Hd22comData data_list = 1 [packed = false];
+}
+message Hd22libao {
+    repeated Hd22libaoData data_list = 1 [packed = false];
+}
+message Hd22rank {
+    repeated Hd22rankData data_list = 1 [packed = false];
+}
+message Hd22zhanlin {
+    repeated Hd22zhanlinData data_list = 1 [packed = false];
+}
+message Hd22task {
+    repeated Hd22taskData data_list = 1 [packed = false];
+}
+message Hd22scopedrop {
+    repeated Hd22scopedropData data_list = 1 [packed = false];
+}
+message Hd23zglbgrop {
+    repeated Hd23zglbgropData data_list = 1 [packed = false];
+}
+message Hd23zglblibao {
+    repeated Hd23zglblibaoData data_list = 1 [packed = false];
+}
+message Hd24jsxflibao {
+    repeated Hd24jsxflibaoData data_list = 1 [packed = false];
+}
+message Hd24jsxftask {
+    repeated Hd24jsxftaskData data_list = 1 [packed = false];
+}
+message Hd24jsxfrank {
+    repeated Hd24jsxfrankData data_list = 1 [packed = false];
+}
+message Hd24com {
+    repeated Hd24comData data_list = 1 [packed = false];
+}
+message Hd25zzhllibao {
+    repeated Hd25zzhllibaoData data_list = 1 [packed = false];
+}
+message Hd26openrankprize {
+    repeated Hd26openrankprizeData data_list = 1 [packed = false];
+}
+message Hd26openrankcom {
+    repeated Hd26openrankcomData data_list = 1 [packed = false];
+}
+message Hd26openranklibao {
+    repeated Hd26openranklibaoData data_list = 1 [packed = false];
+}
+message Hd27lianxu {
+    repeated Hd27lianxuData data_list = 1 [packed = false];
+}
+message Hd29prize {
+    repeated Hd29prizeData data_list = 1 [packed = false];
+}
+message Hd29com {
+    repeated Hd29comData data_list = 1 [packed = false];
+}
+message Hd2lbmmcom {
+    repeated Hd2lbmmcomData data_list = 1 [packed = false];
+}
+message Hd2lbmmtask {
+    repeated Hd2lbmmtaskData data_list = 1 [packed = false];
+}
+message Hd2lbmmpack {
+    repeated Hd2lbmmpackData data_list = 1 [packed = false];
+}
+message Hd2lbmmzhanlin {
+    repeated Hd2lbmmzhanlinData data_list = 1 [packed = false];
+}
+message Hd30dbjl {
+    repeated Hd30dbjlData data_list = 1 [packed = false];
+}
+message Hd31com {
+    repeated Hd31comData data_list = 1 [packed = false];
+}
+message Hd31libao {
+    repeated Hd31libaoData data_list = 1 [packed = false];
+}
+message Hd31rank {
+    repeated Hd31rankData data_list = 1 [packed = false];
+}
+message Hd31zhanlin {
+    repeated Hd31zhanlinData data_list = 1 [packed = false];
+}
+message Hd31task {
+    repeated Hd31taskData data_list = 1 [packed = false];
+}
+message Hd31scopedrop {
+    repeated Hd31scopedropData data_list = 1 [packed = false];
+}
+message Hd32libao {
+    repeated Hd32libaoData data_list = 1 [packed = false];
+}
+message Hd32leiji {
+    repeated Hd32leijiData data_list = 1 [packed = false];
+}
+message Hd33libao {
+    repeated Hd33libaoData data_list = 1 [packed = false];
+}
+message Hd33task {
+    repeated Hd33taskData data_list = 1 [packed = false];
+}
+message Hd34activityshopcom {
+    repeated Hd34activityshopcomData data_list = 1 [packed = false];
+}
+message Hd34activityshop {
+    repeated Hd34activityshopData data_list = 1 [packed = false];
+}
+message Hd35hdzlcom {
+    repeated Hd35hdzlcomData data_list = 1 [packed = false];
+}
+message Hd35hdzlbattlepass {
+    repeated Hd35hdzlbattlepassData data_list = 1 [packed = false];
+}
+message Hd35hdzltask {
+    repeated Hd35hdzltaskData data_list = 1 [packed = false];
+}
+message Hd36dbqbcom {
+    repeated Hd36dbqbcomData data_list = 1 [packed = false];
+}
+message Hd36target {
+    repeated Hd36targetData data_list = 1 [packed = false];
+}
+message Hd37mdzylibao {
+    repeated Hd37mdzylibaoData data_list = 1 [packed = false];
+}
+message Hd37mdzycom {
+    repeated Hd37mdzycomData data_list = 1 [packed = false];
+}
+message Hd37mdzyzixuan {
+    repeated Hd37mdzyzixuanData data_list = 1 [packed = false];
+}
+message Hd38qfzklibao {
+    repeated Hd38qfzklibaoData data_list = 1 [packed = false];
+}
+message Hd38qfzkcom {
+    repeated Hd38qfzkcomData data_list = 1 [packed = false];
+}
+message Hd39djthlibao {
+    repeated Hd39djthlibaoData data_list = 1 [packed = false];
+}
+message Hd3leiji {
+    repeated Hd3leijiData data_list = 1 [packed = false];
+}
+message Hd40com {
+    repeated Hd40comData data_list = 1 [packed = false];
+}
+message Hd40rand {
+    repeated Hd40randData data_list = 1 [packed = false];
+}
+message Hd40libao {
+    repeated Hd40libaoData data_list = 1 [packed = false];
+}
+message Hd41sanxuan1 {
+    repeated Hd41sanxuan1Data data_list = 1 [packed = false];
+}
+message Hd42yhqdcom {
+    repeated Hd42yhqdcomData data_list = 1 [packed = false];
+}
+message Hd42yhqdcjtask {
+    repeated Hd42yhqdcjtaskData data_list = 1 [packed = false];
+}
+message Hd42yhqdfyh {
+    repeated Hd42yhqdfyhData data_list = 1 [packed = false];
+}
+message Hd42yhqdfyhjc {
+    repeated Hd42yhqdfyhjcData data_list = 1 [packed = false];
+}
+message Hd42yhqdfyhrank {
+    repeated Hd42yhqdfyhrankData data_list = 1 [packed = false];
+}
+message Hd42yhqdxylist {
+    repeated Hd42yhqdxylistData data_list = 1 [packed = false];
+}
+message Hd42yhqdlb {
+    repeated Hd42yhqdlbData data_list = 1 [packed = false];
+}
+message Hd42yhqtask {
+    repeated Hd42yhqtaskData data_list = 1 [packed = false];
+}
+message Hd42yhqsign {
+    repeated Hd42yhqsignData data_list = 1 [packed = false];
+}
+message Hd42yhqdzl {
+    repeated Hd42yhqdzlData data_list = 1 [packed = false];
+}
+message Hd43jkdhdh {
+    repeated Hd43jkdhdhData data_list = 1 [packed = false];
+}
+message Hd43jkdhlibao {
+    repeated Hd43jkdhlibaoData data_list = 1 [packed = false];
+}
+message Hd43jkdhlianchong {
+    repeated Hd43jkdhlianchongData data_list = 1 [packed = false];
+}
+message Hd43jkdhshop {
+    repeated Hd43jkdhshopData data_list = 1 [packed = false];
+}
+message Hd43jkdhqiandao {
+    repeated Hd43jkdhqiandaoData data_list = 1 [packed = false];
+}
+message Hd43jkdhtask {
+    repeated Hd43jkdhtaskData data_list = 1 [packed = false];
+}
+message Hd43jkdhleichong {
+    repeated Hd43jkdhleichongData data_list = 1 [packed = false];
+}
+message Hd43jkdhcom {
+    repeated Hd43jkdhcomData data_list = 1 [packed = false];
+}
+message Hd43jkdhzl {
+    repeated Hd43jkdhzlData data_list = 1 [packed = false];
+}
+message Hd44foodcom {
+    repeated Hd44foodcomData data_list = 1 [packed = false];
+}
+message Hd44foodmake {
+    repeated Hd44foodmakeData data_list = 1 [packed = false];
+}
+message Hd44foodmakerw {
+    repeated Hd44foodmakerwData data_list = 1 [packed = false];
+}
+message Hd44foodtaste {
+    repeated Hd44foodtasteData data_list = 1 [packed = false];
+}
+message Hd44foodtasterw {
+    repeated Hd44foodtasterwData data_list = 1 [packed = false];
+}
+message Hd44foodtask {
+    repeated Hd44foodtaskData data_list = 1 [packed = false];
+}
+message Hd44foodjieduan {
+    repeated Hd44foodjieduanData data_list = 1 [packed = false];
+}
+message Hd44foodspecialgift {
+    repeated Hd44foodspecialgiftData data_list = 1 [packed = false];
+}
+message Hd44fooddaygift {
+    repeated Hd44fooddaygiftData data_list = 1 [packed = false];
+}
+message Hd44boss {
+    repeated Hd44bossData data_list = 1 [packed = false];
+}
+message Hd44bossrw {
+    repeated Hd44bossrwData data_list = 1 [packed = false];
+}
+message Hd44foodshop {
+    repeated Hd44foodshopData data_list = 1 [packed = false];
+}
+message Hd46freegift {
+    repeated Hd46freegiftData data_list = 1 [packed = false];
+}
+message Hd46freegiftgroup {
+    repeated Hd46freegiftgroupData data_list = 1 [packed = false];
+}
+message Hd4lnbgtask {
+    repeated Hd4lnbgtaskData data_list = 1 [packed = false];
+}
+message Hd4lnbglibao {
+    repeated Hd4lnbglibaoData data_list = 1 [packed = false];
+}
+message Hd4lnbgchoujiang {
+    repeated Hd4lnbgchoujiangData data_list = 1 [packed = false];
+}
+message Hd4lnbgjiangchi {
+    repeated Hd4lnbgjiangchiData data_list = 1 [packed = false];
+}
+message Hd5xg {
+    repeated Hd5xgData data_list = 1 [packed = false];
+}
+message Hd6hbtask {
+    repeated Hd6hbtaskData data_list = 1 [packed = false];
+}
+message Hd6hblibao {
+    repeated Hd6hblibaoData data_list = 1 [packed = false];
+}
+message Hd7zxsx {
+    repeated Hd7zxsxData data_list = 1 [packed = false];
+}
+message Hd8lckstask {
+    repeated Hd8lckstaskData data_list = 1 [packed = false];
+}
+message Hd9xsdhcom {
+    repeated Hd9xsdhcomData data_list = 1 [packed = false];
+}
+message Hd9xsdhshop {
+    repeated Hd9xsdhshopData data_list = 1 [packed = false];
+}
+message Hdmanage {
+    repeated HdmanageData data_list = 1 [packed = false];
+}
+message Heroicbattle {
+    repeated HeroicbattleData data_list = 1 [packed = false];
+}
+message Playlevel {
+    repeated PlaylevelData data_list = 1 [packed = false];
+}
+message Hero {
+    repeated HeroData data_list = 1 [packed = false];
+}
+message Herocamp {
+    repeated HerocampData data_list = 1 [packed = false];
+}
+message Herolvupneed {
+    repeated HerolvupneedData data_list = 1 [packed = false];
+}
+message Herolvlimit {
+    repeated HerolvlimitData data_list = 1 [packed = false];
+}
+message Generalquality {
+    repeated GeneralqualityData data_list = 1 [packed = false];
+}
+message Herostage {
+    repeated HerostageData data_list = 1 [packed = false];
+}
+message Herostageneed {
+    repeated HerostageneedData data_list = 1 [packed = false];
+}
+message Herostar {
+    repeated HerostarData data_list = 1 [packed = false];
+}
+message Herotalent {
+    repeated HerotalentData data_list = 1 [packed = false];
+}
+message Heroattr {
+    repeated HeroattrData data_list = 1 [packed = false];
+}
+message Soulofwar {
+    repeated SoulofwarData data_list = 1 [packed = false];
+}
+message Heroback {
+    repeated HerobackData data_list = 1 [packed = false];
+}
+message Heroguide {
+    repeated HeroguideData data_list = 1 [packed = false];
+}
+message Herogodguide {
+    repeated HerogodguideData data_list = 1 [packed = false];
+}
+message Heropotential {
+    repeated HeropotentialData data_list = 1 [packed = false];
+}
+message Heropotentialgroup {
+    repeated HeropotentialgroupData data_list = 1 [packed = false];
+}
+message Herosoul {
+    repeated HerosoulData data_list = 1 [packed = false];
+}
+message Item {
+    repeated ItemData data_list = 1 [packed = false];
+}
+message Heroitem {
+    repeated HeroitemData data_list = 1 [packed = false];
+}
+message Cardcomposite {
+    repeated CardcompositeData data_list = 1 [packed = false];
+}
+message Itemgain {
+    repeated ItemgainData data_list = 1 [packed = false];
+}
+message Jjcselect {
+    repeated JjcselectData data_list = 1 [packed = false];
+}
+message Jjcaward {
+    repeated JjcawardData data_list = 1 [packed = false];
+}
+message Jjccommon {
+    repeated JjccommonData data_list = 1 [packed = false];
+}
+message Jjc64common {
+    repeated Jjc64commonData data_list = 1 [packed = false];
+}
+message Jjc64jingcai {
+    repeated Jjc64jingcaiData data_list = 1 [packed = false];
+}
+message Jjc64desc {
+    repeated Jjc64descData data_list = 1 [packed = false];
+}
+message Language {
+    repeated LanguageData data_list = 1 [packed = false];
+}
+message Level {
+    repeated LevelData data_list = 1 [packed = false];
+}
+message Chapter {
+    repeated ChapterData data_list = 1 [packed = false];
+}
+message Levelstprize {
+    repeated LevelstprizeData data_list = 1 [packed = false];
+}
+message Welfarelottery {
+    repeated WelfarelotteryData data_list = 1 [packed = false];
+}
+message Lineup {
+    repeated LineupData data_list = 1 [packed = false];
+}
+message Lineupadd {
+    repeated LineupaddData data_list = 1 [packed = false];
+}
+message Mail {
+    repeated MailData data_list = 1 [packed = false];
+}
+message Martialartsreward {
+    repeated MartialartsrewardData data_list = 1 [packed = false];
+}
+message Martialartsvalue {
+    repeated MartialartsvalueData data_list = 1 [packed = false];
+}
+message Martialartszqreward {
+    repeated MartialartszqrewardData data_list = 1 [packed = false];
+}
+message Martialarcom {
+    repeated MartialarcomData data_list = 1 [packed = false];
+}
+message Model {
+    repeated ModelData data_list = 1 [packed = false];
+}
+message Npc {
+    repeated NpcData data_list = 1 [packed = false];
+}
+message Npcgroup {
+    repeated NpcgroupData data_list = 1 [packed = false];
+}
+message Robortgroup {
+    repeated RobortgroupData data_list = 1 [packed = false];
+}
+message Npcpet {
+    repeated NpcpetData data_list = 1 [packed = false];
+}
+message Npcartifact {
+    repeated NpcartifactData data_list = 1 [packed = false];
+}
+message Passbarrier {
+    repeated PassbarrierData data_list = 1 [packed = false];
+}
+message Barrierbuff {
+    repeated BarrierbuffData data_list = 1 [packed = false];
+}
+message Bianguantuxijiangli {
+    repeated BianguantuxijiangliData data_list = 1 [packed = false];
+}
+message Pay {
+    repeated PayData data_list = 1 [packed = false];
+}
+message Pet {
+    repeated PetData data_list = 1 [packed = false];
+}
+message Petelixirbase {
+    repeated PetelixirbaseData data_list = 1 [packed = false];
+}
+message Petelixir {
+    repeated PetelixirData data_list = 1 [packed = false];
+}
+message Petpos {
+    repeated PetposData data_list = 1 [packed = false];
+}
+message Petstar {
+    repeated PetstarData data_list = 1 [packed = false];
+}
+message Petstage {
+    repeated PetstageData data_list = 1 [packed = false];
+}
+message Petskill {
+    repeated PetskillData data_list = 1 [packed = false];
+}
+message Petgift {
+    repeated PetgiftData data_list = 1 [packed = false];
+}
+message Petaction {
+    repeated PetactionData data_list = 1 [packed = false];
+}
+message Petsoul {
+    repeated PetsoulData data_list = 1 [packed = false];
+}
+message Explicit {
+    repeated ExplicitData data_list = 1 [packed = false];
+}
+message Qudaocom {
+    repeated QudaocomData data_list = 1 [packed = false];
+}
+message Qyhcchengjiu {
+    repeated QyhcchengjiuData data_list = 1 [packed = false];
+}
+message Qyhcnpc {
+    repeated QyhcnpcData data_list = 1 [packed = false];
+}
+message Qyhccom {
+    repeated QyhccomData data_list = 1 [packed = false];
+}
+message Qyhcpipei {
+    repeated QyhcpipeiData data_list = 1 [packed = false];
+}
+message Randname {
+    repeated RandnameData data_list = 1 [packed = false];
+}
+message Rankaward {
+    repeated RankawardData data_list = 1 [packed = false];
+}
+message Rank {
+    repeated RankData data_list = 1 [packed = false];
+}
+message Ranklist {
+    repeated RanklistData data_list = 1 [packed = false];
+}
+message Daycumulativeitem {
+    repeated DaycumulativeitemData data_list = 1 [packed = false];
+}
+message Totalcumulative {
+    repeated TotalcumulativeData data_list = 1 [packed = false];
+}
+message Rolelvmail {
+    repeated RolelvmailData data_list = 1 [packed = false];
+}
+message Daymail {
+    repeated DaymailData data_list = 1 [packed = false];
+}
+message Cumulativecom {
+    repeated CumulativecomData data_list = 1 [packed = false];
+}
+message Rebatedjq {
+    repeated RebatedjqData data_list = 1 [packed = false];
+}
+message Recycle {
+    repeated RecycleData data_list = 1 [packed = false];
+}
+message Robotmatch {
+    repeated RobotmatchData data_list = 1 [packed = false];
+}
+message Robotnpc {
+    repeated RobotnpcData data_list = 1 [packed = false];
+}
+message Role {
+    repeated RoleData data_list = 1 [packed = false];
+}
+message Rolelv {
+    repeated RolelvData data_list = 1 [packed = false];
+}
+message Rule {
+    repeated RuleData data_list = 1 [packed = false];
+}
+message Runerefining {
+    repeated RunerefiningData data_list = 1 [packed = false];
+}
+message Runerefiningwarehouse {
+    repeated RunerefiningwarehouseData data_list = 1 [packed = false];
+}
+message Runerefiningdraw {
+    repeated RunerefiningdrawData data_list = 1 [packed = false];
+}
+message Runerefiningcost {
+    repeated RunerefiningcostData data_list = 1 [packed = false];
+}
+message Runerefiningcommon {
+    repeated RunerefiningcommonData data_list = 1 [packed = false];
+}
+message Rune {
+    repeated RuneData data_list = 1 [packed = false];
+}
+message Runelevel {
+    repeated RunelevelData data_list = 1 [packed = false];
+}
+message Levelmaster {
+    repeated LevelmasterData data_list = 1 [packed = false];
+}
+message Addattr {
+    repeated AddattrData data_list = 1 [packed = false];
+}
+message Bottom {
+    repeated BottomData data_list = 1 [packed = false];
+}
+message Shengbinglist {
+    repeated ShengbinglistData data_list = 1 [packed = false];
+}
+message Shengbinglv {
+    repeated ShengbinglvData data_list = 1 [packed = false];
+}
+message Shengbingstar {
+    repeated ShengbingstarData data_list = 1 [packed = false];
+}
+message Shengbingxiliancom {
+    repeated ShengbingxiliancomData data_list = 1 [packed = false];
+}
+message Shengbingxilianlv {
+    repeated ShengbingxilianlvData data_list = 1 [packed = false];
+}
+message Shengbingxiliandraw {
+    repeated ShengbingxiliandrawData data_list = 1 [packed = false];
+}
+message Shengbingxilianchance {
+    repeated ShengbingxilianchanceData data_list = 1 [packed = false];
+}
+message Shengbingxilianauto {
+    repeated ShengbingxilianautoData data_list = 1 [packed = false];
+}
+message Shop {
+    repeated ShopData data_list = 1 [packed = false];
+}
+message Shopitem {
+    repeated ShopitemData data_list = 1 [packed = false];
+}
+message Shoppay {
+    repeated ShoppayData data_list = 1 [packed = false];
+}
+message Shopdjq {
+    repeated ShopdjqData data_list = 1 [packed = false];
+}
+message Shopdjqcom {
+    repeated ShopdjqcomData data_list = 1 [packed = false];
+}
+message Shopaut {
+    repeated ShopautData data_list = 1 [packed = false];
+}
+message Chapters {
+    repeated ChaptersData data_list = 1 [packed = false];
+}
+message Chapterchests {
+    repeated ChapterchestsData data_list = 1 [packed = false];
+}
+message Starchallenge {
+    repeated StarchallengeData data_list = 1 [packed = false];
+}
+message Dailysweeping {
+    repeated DailysweepingData data_list = 1 [packed = false];
+}
+message Signinreward {
+    repeated SigninrewardData data_list = 1 [packed = false];
+}
+message Signintotalreward {
+    repeated SignintotalrewardData data_list = 1 [packed = false];
+}
+message Signineightdays {
+    repeated SignineightdaysData data_list = 1 [packed = false];
+}
+message Skinlist {
+    repeated SkinlistData data_list = 1 [packed = false];
+}
+message Skinlv {
+    repeated SkinlvData data_list = 1 [packed = false];
+}
+message Sound {
+    repeated SoundData data_list = 1 [packed = false];
+}
+message Initialspirit {
+    repeated InitialspiritData data_list = 1 [packed = false];
+}
+message Spiritupgrades {
+    repeated SpiritupgradesData data_list = 1 [packed = false];
+}
+message Starchar {
+    repeated StarcharData data_list = 1 [packed = false];
+}
+message Starposition {
+    repeated StarpositionData data_list = 1 [packed = false];
+}
+message Strategyguide {
+    repeated StrategyguideData data_list = 1 [packed = false];
+}
+message Strategy {
+    repeated StrategyData data_list = 1 [packed = false];
+}
+message Sy10mdtqxq {
+    repeated Sy10mdtqxqData data_list = 1 [packed = false];
+}
+message Sy11zslb {
+    repeated Sy11zslbData data_list = 1 [packed = false];
+}
+message Sy1privilegegift {
+    repeated Sy1privilegegiftData data_list = 1 [packed = false];
+}
+message Sy1privilegegiftpowers {
+    repeated Sy1privilegegiftpowersData data_list = 1 [packed = false];
+}
+message Sy1privilegegiftrebate {
+    repeated Sy1privilegegiftrebateData data_list = 1 [packed = false];
+}
+message Sy1privilegegiftpowersrebate {
+    repeated Sy1privilegegiftpowersrebateData data_list = 1 [packed = false];
+}
+message Sy2monthlypass {
+    repeated Sy2monthlypassData data_list = 1 [packed = false];
+}
+message Sy2vipbate {
+    repeated Sy2vipbateData data_list = 1 [packed = false];
+}
+message Sy3monthgift {
+    repeated Sy3monthgiftData data_list = 1 [packed = false];
+}
+message Sy4firstpay {
+    repeated Sy4firstpayData data_list = 1 [packed = false];
+}
+message Sy4pobing {
+    repeated Sy4pobingData data_list = 1 [packed = false];
+}
+message Sy4dayfirstpay {
+    repeated Sy4dayfirstpayData data_list = 1 [packed = false];
+}
+message Sy4leitian {
+    repeated Sy4leitianData data_list = 1 [packed = false];
+}
+message Sy4lianxu {
+    repeated Sy4lianxuData data_list = 1 [packed = false];
+}
+message Mrthlibao {
+    repeated MrthlibaoData data_list = 1 [packed = false];
+}
+message Sy6zhutilibaogrop {
+    repeated Sy6zhutilibaogropData data_list = 1 [packed = false];
+}
+message Sy6zhutilibaopro {
+    repeated Sy6zhutilibaoproData data_list = 1 [packed = false];
+}
+message Sy8gift {
+    repeated Sy8giftData data_list = 1 [packed = false];
+}
+message Sy9mdtq {
+    repeated Sy9mdtqData data_list = 1 [packed = false];
+}
+message Task {
+    repeated TaskData data_list = 1 [packed = false];
+}
+message Hdtask {
+    repeated HdtaskData data_list = 1 [packed = false];
+}
+message Tasktrigger {
+    repeated TasktriggerData data_list = 1 [packed = false];
+}
+message Taskactive {
+    repeated TaskactiveData data_list = 1 [packed = false];
+}
+message Tsheet1 {
+    repeated Tsheet1Data data_list = 1 [packed = false];
+}
+message Tianminglist {
+    repeated TianminglistData data_list = 1 [packed = false];
+}
+message Tianminglv {
+    repeated TianminglvData data_list = 1 [packed = false];
+}
+message Tianmingstar {
+    repeated TianmingstarData data_list = 1 [packed = false];
+}
+message Tianmingskill {
+    repeated TianmingskillData data_list = 1 [packed = false];
+}
+message Tianmingtujian {
+    repeated TianmingtujianData data_list = 1 [packed = false];
+}
+message Tianmingshu {
+    repeated TianmingshuData data_list = 1 [packed = false];
+}
+message Tianminglibao {
+    repeated TianminglibaoData data_list = 1 [packed = false];
+}
+message Tianmingcom {
+    repeated TianmingcomData data_list = 1 [packed = false];
+}
+message Maintable {
+    repeated MaintableData data_list = 1 [packed = false];
+}
+message Monstertable {
+    repeated MonstertableData data_list = 1 [packed = false];
+}
+message Rewardmissio {
+    repeated RewardmissioData data_list = 1 [packed = false];
+}
+message Bountyreward {
+    repeated BountyrewardData data_list = 1 [packed = false];
+}
+message Petround {
+    repeated PetroundData data_list = 1 [packed = false];
+}
+message Petgroup {
+    repeated PetgroupData data_list = 1 [packed = false];
+}
+message Timeshop {
+    repeated TimeshopData data_list = 1 [packed = false];
+}
+message Timebattlebuff {
+    repeated TimebattlebuffData data_list = 1 [packed = false];
+}
+message Title {
+    repeated TitleData data_list = 1 [packed = false];
+}
+message Topui {
+    repeated TopuiData data_list = 1 [packed = false];
+}
+message Town {
+    repeated TownData data_list = 1 [packed = false];
+}
+message Townprizes {
+    repeated TownprizesData data_list = 1 [packed = false];
+}
+message Trans {
+    repeated TransData data_list = 1 [packed = false];
+}
+message Trial {
+    repeated TrialData data_list = 1 [packed = false];
+}
+message Trialprize {
+    repeated TrialprizeData data_list = 1 [packed = false];
+}
+message Trialnub {
+    repeated TrialnubData data_list = 1 [packed = false];
+}
+message Cpprize {
+    repeated CpprizeData data_list = 1 [packed = false];
+}
+message Vip {
+    repeated VipData data_list = 1 [packed = false];
+}
+message Vipdailyexp {
+    repeated VipdailyexpData data_list = 1 [packed = false];
+}
+message Vipdes {
+    repeated VipdesData data_list = 1 [packed = false];
+}
+message Yuanshikaicaishijian {
+    repeated YuanshikaicaishijianData data_list = 1 [packed = false];
+}
+message Yuanshikaicaibaoxiang {
+    repeated YuanshikaicaibaoxiangData data_list = 1 [packed = false];
+}
+message Yuanshikaicaicom {
+    repeated YuanshikaicaicomData data_list = 1 [packed = false];
+}
+message Yuanshikaicaiduihuan {
+    repeated YuanshikaicaiduihuanData data_list = 1 [packed = false];
+}
+message Wisecounsel {
+    repeated WisecounselData data_list = 1 [packed = false];
+}
+message Wisecounselstar {
+    repeated WisecounselstarData data_list = 1 [packed = false];
+}
+message Wisecounsellevel {
+    repeated WisecounsellevelData data_list = 1 [packed = false];
+}
+message Wisecounselopen {
+    repeated WisecounselopenData data_list = 1 [packed = false];
+}
+message Booksgrade {
+    repeated BooksgradeData data_list = 1 [packed = false];
+}
+message Booksconsumes {
+    repeated BooksconsumesData data_list = 1 [packed = false];
+}
+message Booksgradelevel {
+    repeated BooksgradelevelData data_list = 1 [packed = false];
+}
+message Wjszcom {
+    repeated WjszcomData data_list = 1 [packed = false];
+}
+message Wjszlv {
+    repeated WjszlvData data_list = 1 [packed = false];
+}
+message Wjszstar {
+    repeated WjszstarData data_list = 1 [packed = false];
+}
+message Wjsztalent {
+    repeated WjsztalentData data_list = 1 [packed = false];
+}
+message Worldlevelcoefficient {
+    repeated WorldlevelcoefficientData data_list = 1 [packed = false];
+}
+message Worldlevelprize {
+    repeated WorldlevelprizeData data_list = 1 [packed = false];
+}
+message Wzzzrank {
+    repeated WzzzrankData data_list = 1 [packed = false];
+}
+message Wzzzduanbwei {
+    repeated WzzzduanbweiData data_list = 1 [packed = false];
+}
+message Wzzzcom {
+    repeated WzzzcomData data_list = 1 [packed = false];
+}
+message Wzzzdayprize {
+    repeated WzzzdayprizeData data_list = 1 [packed = false];
+}
+message Xieyi1 {
+    repeated Xieyi1Data data_list = 1 [packed = false];
+}
+message Xieyi2 {
+    repeated Xieyi2Data data_list = 1 [packed = false];
+}
+message Xieyi3 {
+    repeated Xieyi3Data data_list = 1 [packed = false];
+}
+message Xieyi4 {
+    repeated Xieyi4Data data_list = 1 [packed = false];
+}
+message Yinghunlist {
+    repeated YinghunlistData data_list = 1 [packed = false];
+}
+message Yinghunlevel {
+    repeated YinghunlevelData data_list = 1 [packed = false];
+}
+message Yinghunstar {
+    repeated YinghunstarData data_list = 1 [packed = false];
+}
+message Yinghunskill {
+    repeated YinghunskillData data_list = 1 [packed = false];
+}
+message Yinghuncom {
+    repeated YinghuncomData data_list = 1 [packed = false];
+}
+message Zhenfalist {
+    repeated ZhenfalistData data_list = 1 [packed = false];
+}
+message Zhenfacom {
+    repeated ZhenfacomData data_list = 1 [packed = false];
+}
+message Zhenfalv {
+    repeated ZhenfalvData data_list = 1 [packed = false];
+}
+message Zhenfaguide {
+    repeated ZhenfaguideData data_list = 1 [packed = false];
+}
+message Zhenfastar {
+    repeated ZhenfastarData data_list = 1 [packed = false];
+}
+message Zhenfagift {
+    repeated ZhenfagiftData data_list = 1 [packed = false];
+}
+message Lingzhuattr {
+    repeated LingzhuattrData data_list = 1 [packed = false];
+}
+message Lingzhucomponent {
+    repeated LingzhucomponentData data_list = 1 [packed = false];
+}
+
+
